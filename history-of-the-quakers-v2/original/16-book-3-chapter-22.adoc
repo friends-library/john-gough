@@ -37,7 +37,7 @@ and the question concerning the reasonableness thereof
 to be more freely agitated in sundry publications.
 The king also in his speech at the opening of the parliament in 1668,
 expressed his desire that they would take into their serious deliberation
-the means of affecting an union amongst all his protestant subjects,
+the means of effecting an union amongst all his protestant subjects,
 whereby they might be induced not only to submit quietly to the government,
 but cheerfully give their assistance to its support.
 But the majority of the House of Commons,
@@ -50,13 +50,13 @@ and for preserving the peace of the kingdom against
 unlawful assemblies of papists and non-conformists.
 The king issued the proclamation accordingly,
 yet it appears not to have been attended with very heavy consequences to the dissenters.
-For in the course or the succeeding year their hopes were again revived,
+For in the course of the succeeding year their hopes were again revived,
 those sects who to avoid persecution had usually met clandestinely,
 now appeared more openly, and ventured to assemble publicly for religious worship.
 A more generous way of thinking seemed to be adopted by some leading men among the episcopalians.
-A scheme was set on comprehending the presbyterians in the body of the established church,
+A scheme was set on foot for comprehending the presbyterians in the body of the established church,
 and granting a toleration to other dissenters.
-The Lord Chief Justice Hale undertook to draw up a bill for this tolerate purpose,
+The Lord Chief Justice Hale undertook to draw up a bill for this purpose,
 and Sir Orlando Bridgeman to support it with his whole interest.
 But the design coming to the cognizance of some of the bishops,
 they quickly took the alarm and spread it to the rest.
@@ -70,9 +70,9 @@ to put the laws in force against the non-conformists,
 and particularly against the preachers, according to the Statute of 17 Car.
 II. which prohibits their residing in corporations.
 
-The parliament, upon their meeting after the addresses prorogation,
+The parliament, upon their meeting after the prorogation,
 seconded the efforts of the bishops,
-the king by an address of thanks to the king for his proclamation;
+by an address of thanks to the king for his proclamation;
 by a vote prohibiting any member from bringing in the proposed bill in favour of non-conformists,
 and by appointing a committee to make exact inquiry into their conduct;
 who in result of their inquiry reported,
@@ -118,7 +118,7 @@ conventicle or meeting, under colour or pretence of any exercise of religion,
 in any other manner than according to the liturgy and practice of the church of England,
 where there are five persons or more present besides those of the said household,
 in such cases the offender shall pay 5s. for the first offence; and 10s. for the second.
-And the preacher or teachers`' in any such meetings shall forfeit 20£. for the first,
+And the preacher or teachers in any such meetings shall forfeit 20£. for the first,
 and 40£. for the second offence.
 And those who knowingly suffer such conventicles in their houses, barns, yards,
 etc. shall forfeit 20£. Any justice of peace on the oath of two witnesses,
@@ -138,7 +138,7 @@ and the other third to the informer or his assistants,
 regard being had to their diligence and industry in discovering,
 dispersing and punishing the said conventicles.
 The fines upon ministers for preaching are to be levied also by distress;
-and in case of poverty, upon the good and chattels of any other present;
+and in case of poverty, upon the goods and chattels of any other present;
 and the like upon the house where the conventicle is held,
 and the money to be divided as above.
 
@@ -171,8 +171,8 @@ and if cast to pay treble damages.
 
 --
 
-The palpable injustice of this iniquitous law upon this did not escape
-the notice of these who were exposed to the danger of suffering thereby;
+The palpable injustice of this iniquitous law did not escape
+the notice of those who were exposed to the danger of suffering thereby;
 they in their own behalf remarked with freedom upon this flagrant violation
 of the established privileges of the people of England.
 
@@ -216,11 +216,6 @@ to apply power only to oppress, and reverse the scriptural qualification for mag
 to the encouragement of evil-doers, and the punishment of those that do well;
 and that many of them actually did so abundantly
 appeared in divers prosecutions by this act.
-As to oppress, and reverse the scriptural qualification for magistracy,
-to the encouragement of evil-doers, and the punishment of those that do well;
-and that many of them actually did so abundantly
-appeared in divers prosecutions by this act.
-
 As an act of such flagrant injustice and pernicious tendency to
 so great a body of the people must bring discredit to the framers,
 promoters and partisans thereof, the greater part of the historians,
@@ -369,7 +364,7 @@ of dissenters meetings of every sort there were in each county,
 and where kept; what number of persons frequented them, and of what ranks;
 who among them were persons of estate, and where they lived;
 that when afterwards they should have troubled the waters,
-they might the better know where with most advantage to cast their nets.`"^
+they might the better know where with most advantage to cast their nets.^
 footnote:[The same author gives this account of one of these emissaries.
 He whose post was assigned him in the county of Bucks,
 thrust himself upon a friend under the counterfeit appearance of a Quaker;
@@ -411,7 +406,7 @@ or to prevent their being detected in the violation of it.^
 footnote:[The ministers would preach in large families with only four strangers,
 and as many under the age of sixteen as would come, and at other times,
 where people might hear in several adjoining houses;
-but after all infinite mischief`'s ensued; families were impoverished and divided;
+but after all infinite mischiefs ensued; families were impoverished and divided;
 friendship between neighbours interrupted, and general distrust and
 jealousy succeeded. [.book-title]#Neale,# v. 2. p. 675.]
 Yet they could not by any contrivance entirely escape the vigilance of the informers,
@@ -429,7 +424,7 @@ many of the executors of this severe law acted up fully to its
 spirit in their severity and injustice in the execution thereof,
 whereby many an honest and industrious family was stripped of the fruits of their industry.
 At London, and in several other places, many were cruelly spoiled of their property;
-people of considerable substance reduced to extreme poverty shop goods
+people of considerable substance reduced to extreme poverty, shop goods
 and household goods so thoroughly swept away by the hardhearted spoilers,
 that the sick have had their beds taken from under them,
 and they themselves laid upon the floor.
@@ -440,7 +435,7 @@ and many of those that remained seem to have been of that kind,
 who go under the denomination of trading justices,
 mercenary enough to look for their share of the booty.
 And the informers in general were men of the vilest characters, and of the meanest class,
-idle, prostigate and infamous; extravagant, needy and rapacious.
+idle, profligate and infamous; extravagant, needy and rapacious.
 Such justices and such assistants were not only prompt to plunder,
 but dextrous in the dividing of the spoil; so that it is said,
 the king and the poor frequently got but little for their share.
@@ -600,7 +595,7 @@ the informers gave them much personal abuse,
 and robbed one of the prisoners of his purse and money.]
 
 Severe as this act against conventicles was,
-yet the villainy and perjury or the informers,
+yet the villainy and perjury of the informers,
 and prejudice of sundry justices against this people frequently urged
 them to acts of severity and injustice beyond the letter of the law;
 which excited some of the sufferers to appeal,
@@ -636,11 +631,11 @@ they repeated the same verdict six times successively,
 and were as often repulsed by the court;
 but the jurors continuing steadfast in their opinion, the verdict was at length recorded;
 but the court at the same time directed the officers to empannel another
-jury for the next trial They also sent an officer to prison for procuring
+jury for the next trial. They also sent an officer to prison for procuring
 the jury a copy of the king`'s proclamation at their request.
 But though the verdict had been recorded,
 yet afterward the justices knowing one of the jury to be of a timorous disposition,
-prevailed on him to say, he had not consented toil,
+prevailed on him to say, he had not consented to it,
 and on that pretence sent out the jury again,
 with such threats as produced a contrary verdict,
 the men being overawed by the court to act against their consciences.
@@ -671,11 +666,11 @@ Nevertheless, and though no evidence appeared against him,
 the Recorder endeavoured to invalidate the testimony of his witnesses,
 and so wrought upon the jury that they brought him in guilty of being at the other meeting,
 for which he was fined 10£. By which fine and the charges of his appeal,
-he computed the damage by him sustained to be at least 40.
+he computed the damage by him sustained to be at least 40£.
 {footnote-paragraph-split}
 Henry
 Kendon of London,
-had distress made on his goods for 50£.£. being the contents of
+had distress made on his goods for 50£. being the contents of
 five several warrants granted against him in one and the same day;
 he appealed, and was cast on three of these indictments, by the evidence of a woman,
 who was afterwards proved to be perjured,
@@ -685,7 +680,7 @@ but the whole of his loss and charges amounted to 72£.
 {footnote-paragraph-split}
 William
 Collard of Southwark,
-had his goods seized by a warrant with a wrong name, where upon he appealed;
+had his goods seized by a warrant with a wrong name, whereupon he appealed;
 but the jury upon trial, though inclined to acquit him,
 being sent out three times by the bench with threatening words, at last said,
 they thought it must be for the king;
@@ -718,7 +713,7 @@ they desired that the informers might give in their depositions in their hearing
 but the justices would not grant it; for they were so partially disposed,
 that one of them told John Penford, who had a considerable estate,
 that he would reduce him to poverty.
-They fined John Penford 30£. 20£. for the house, and 10£.£. for a preacher,
+They fined John Penford 30£. 20£. for the house, and 10£. for a preacher,
 though no preacher was there; they also fined several others 3£. 6s. 8d. each,
 so that the whole amounted to 50£. Penford and another appealed to the quarter sessions,
 and retained counsel to plead their cause.
@@ -810,10 +805,10 @@ And it is to be observed that where the fines imposed
 did not exceed 10s. there lay no appeal,
 although judgment were ever so partial, or the distress ever so exorbitant.
 
-The penalty for the preacher being 20£. For the first offence, and 40£. for the second,
+The penalty for the preacher being 20£. for the first offence, and 40£. for the second,
 was,
 in the view of these unconscientious informers too valuable an
-acquisition to the fines of 5s. And 10s. not to be brought in,
+acquisition to the fines of 5s. and 10s. not to be brought in,
 in addition thereto;
 for this purpose they often swore against a preacher when there was none there,
 nor a word spoken in the meeting;
@@ -827,12 +822,12 @@ they went and made information that James Radcliff preached there,
 who was not at that meeting;
 however the justices upon this evidence fined him
 20£. for which the officers broke open five doors,
-and took away twelve kine, and an horse worth 39£.£.
+and took away twelve kine, and an horse worth 39£.
 {footnote-paragraph-split}
 William Claytor of Elton in Nottinghamshire,
 and John Barker of Bingham, were together at a friend`'s house,
 where were no others but the family; an informer came in,
-and asked William some usual familiar questions, to whom he gave him proper answers:
+and asked William some usual familiar questions, to which he gave him proper answers:
 upon which he gave information to a justice, that there was a meeting,
 and that William Claytor spake,
 whereupon the justice fined William 20£. and John Barker 12£. [.book-title]#Besse,# v. 1. p. 555.
@@ -869,7 +864,7 @@ when the informer missed in his evidence either in
 the day of the month or the like in the complaint.
 In London, the lord mayor sitting in a court of aldermen,
 an impudent informer made his appearance,
-with such a number of information as would have wronged
+with such a number of informations as would have wronged
 the parties informed against of 1500£. but the mayor,
 in abhorrence, adjourned the court.
 Yet this hardy informer, not satisfied to let the matter fall,
@@ -880,7 +875,7 @@ George Fox being at this time in London,
 published remarks upon the injustice of this law, in order, if possible,
 to move the government to moderation:
 but at the same time being apprehensive of an impending storm,
-he wrote epistle to his friends,
+he wrote an epistle to his friends,
 to exhort them to faithfulness and steadfastness in their testimony to the truth,
 and to christian patience,
 in bearing the sufferings which might be permitted to try their faith.

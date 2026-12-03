@@ -37,7 +37,7 @@ and slaying several of their people, diverted their attention,
 to remove from them a more formidable enemy than the people called Quakers.
 
 There was yet no relaxation of the persecution of dissenters in England;
-but the rigour where with they were treated received
+but the rigour wherewith they were treated received
 new force every succeeding year of this reign.
 Such was the fierceness of parties against each other,
 and so generally was the nation divided, that there was no class, but what either was,
@@ -54,7 +54,7 @@ was not hasty in convening them, but had prevented their sitting by sundry proro
 The interval betwixt the dissolution of the late
 parliament and the convening of this for business,
 increased the jealousy of that part of the nation,
-which had entertained suspicions and fears of the designs the court;
+which had entertained suspicions and fears of the designs of the court;
 these distrusts excited many corporations to present
 petitions to the king to assemble the parliament;
 and notwithstanding the king`'s displeasure thereat,
@@ -62,7 +62,7 @@ and his publication of a proclamation prohibiting them,
 petitions were sent up from all parts, earnestly soliciting for a session of parliament.
 
 The king and his partisans,
-finding his displeasure and his proclamations ineffectual to put a stop to the petititons,
+finding his displeasure and his proclamations ineffectual to put a stop to the petitions,
 had recourse to the like popular arts by which many of them were procured,
 to procure petitions of a contrary tendency from divers parts of the nation,
 expressing their detestation and abhorrence of the seditious practice of the late petitioners,
@@ -135,7 +135,7 @@ and therefore were suspected by their antagonists of adopting republican princip
 the other party, on the contrary, were for placing the king above the law,
 or making the law subservient to his will,
 of which this declaration of the recorder is an evident instance; for, according to him,
-the laws were to operate, nor on account of their fitness or unfitness,
+the laws were to operate, not on account of their fitness or unfitness,
 but the king`'s pleasure; to lie dormant or to be put in force,
 not as being unjust or just, but as the king should issue his orders,
 which is making them laws or no laws at the sole will of the king.]
@@ -149,7 +149,7 @@ I`'ll give an account of the cause.
 They had gathered together a company of about two hundred,
 and officers went from me to dissipate them but could not,
 and thereupon I sent the sheriff, who took them away; and they being brought before me,
-I proffered them, "`if they would pay their fines, I would not commit them;
+I proffered them, if they would pay their fines, I would not commit them;
 and upon their refusal, I tendered them the oath of allegiance, which,
 as they were not willing to take, I sent them to jail.`"
 George Whitehead remarked,
@@ -178,8 +178,8 @@ He knows the law and we must acquiesce in his judgment.`"
 The major part of the justices did not seem to approve of the Recorder`'s conduct,
 but inclined to set them at liberty.
 The recorder, piqued thereat, as a tacit censure on his conduct,
-infilled upon administering the oath, and prevailed so far,
-that both by the prisoners being discharged by the
+insisted upon administering the oath, and prevailed so far,
+that both the prisoners being discharged by the
 court from the matter contained in the two mittimuses,
 had the oath tendered to them,
 and for refusal thereof they were committed again '`till the next quarter sessions.
@@ -200,7 +200,7 @@ and discharged from their imprisonment, after a confinement of sixteen weeks.
 To recite the various cases of sufferings would appear
 a needless repetition of similar occurrences;
 in this year, as in the former, they were prosecuted for not taking oaths;
-as Popish recusants; on the statute for the forfeiture of 20I a month,
+as Popish recusants; on the statute for the forfeiture of 20£. a month,
 or two-thirds of estates for absence from the public worship;
 hunted and spoiled by informers;
 subjected to excessive distraints for ecclesiastical demands;
@@ -256,7 +256,7 @@ encouraged the people called Quakers to present their case to the king and parli
 Representing their complaint against the late prosecutions
 in the Exchequer for two-thirds of their estates,
 which for two years last past had been seized into the king`'s
-hands upon made old statutes made against popish recusants;
+hands upon old statutes made against popish recusants;
 levies daily made thereupon by the sheriffs throughout many counties in England;
 the unreasonableness whereof they proceed to demonstrate,
 by a particular examination of the preambles of these acts, and the occasion thereof;

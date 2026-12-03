@@ -33,7 +33,7 @@ presented the following address:
 To king William the third, over England, etc.
 
 [.blurb]
-=== To grateful acknowledgment of the People commonly called Quakers, humbly presented.
+=== The grateful acknowledgment of the People commonly called Quakers, humbly presented.
 
 [.salutation]
 May it please the king,
@@ -49,7 +49,7 @@ we heartily wish that we and all others concerned may be truly
 sensible and humbly thankful to Almighty God for the same,
 that the peace may be a lasting and perpetual blessing.
 
-And now, O king, the God of peace having returned thee in safety, it is,
+And now, O king, the God of peace having returned thee in safety, it is
 cause of joy to them that fear him,
 to hear thy good and seasonable resolution effectually
 to discourage profaneness and immorality,
@@ -69,7 +69,7 @@ London, 7th of 11mo called January, 1697.
 
 The society of people, called Quakers,
 although they now enjoyed the exemptions of the act of toleration,
-did not enjoy them unmolested, revived.
+did not enjoy them unmolested.
 There still survived a spirit of persecution and
 intolerance in sundry ecclesiastics and others,
 who envied them the liberty with which they were favoured,
@@ -93,7 +93,7 @@ nor gain the advantage they expected and aimed at in this dispute.
 
 Being disappointed in their hopes in this verbal controversy, they then took up the pen,
 and published two tracts, entitled, 1st [.book-title]#A Brief Discovery, Etc.#
-2nd, [.book-title]#Some of the Quakers Many Horrid Blasphemies;#
+2nd, [.book-title]#Some Few of the Quakers Many Horrid Blasphemies;#
 and now discovering their real intention,
 they presented these calumniating tracts to the parliament or members thereof,
 to prepare the way for their further attempts.
@@ -268,7 +268,7 @@ In this year this society in the city of London in particular,
 was deprived of the company and services of a very valuable
 and respectable member in the decease of Charles Marshall,
 who had fixed his residence for several years past in that city.
-He was born in the city of Bristol, in the 4th month,
+He was born in the city of Bristol, in the 4th month, 1637,
 and his parents being persons of religious and virtuous
 dispositions gave him a good education,
 directed to cultivate a similar virtuous disposition in him,
@@ -292,7 +292,7 @@ As he grew in years and experience,
 he perceived that many of these people departed from
 the pure principle of light and grace,
 into lifeless and empty profession, wherefore he became dissatisfied with them,
-and left them, spending;
+and left them, spending
 much time in solitary retirement in the fields and
 woods to pour forth his supplications to the Almighty,
 and meditate in his law, out of the sight or observation of men;
@@ -484,11 +484,12 @@ for those that are enjoyers of such things should see that they be good stewards
 Oh, the many poor families such persons might be an help to!
 How easily might they with a little assist many a family to live in the world! and what
 a comfort would it be for such to see the fruits of their charity in their lifetime?
+____
+
 Some of his last words were these,
 That he had not handled the word of the Lord deceitfully, nor done the work negligently;
 earnestly desiring friends might live in love, and keep in the unity of the spirit,
 which is the bond of peace.
-____
 
 As his last moments approached he closed his eyes with his own hand,
 with composure of mind, as one from whom the sting of death was taken away,
@@ -560,7 +561,7 @@ he became deeply experienced in the work of sanctification,
 and in the mysteries of the kingdom of Heaven;
 whereby he was made an able minister of the gospel,
 being reputed by his contemporaries like Apollos,
-eloquent man and mighty in the scriptures, which he highly esteemed,
+an eloquent man and mighty in the scriptures, which he highly esteemed,
 and had an excellent gift in opening the mysteries thereof;
 and was careful to adorn his ministry by a circumspect conversation,
 coupled with the fear of the Lord.
@@ -645,14 +646,14 @@ cannot; well! it will soon be my turn also.
 
 Yet in the intermissions of his distemper he appeared frequently
 so strong and lively in the spiritual warfare,
-in his advanced age, that many were, ready to think,
-he might properly adopt the language of Caleb, "`As yet I am as strong; this day,
-as I was in the day that Moses sent me; as my strength was then, even so is,
+in his advanced age, that many were ready to think,
+he might properly adopt the language of Caleb, "`As yet I am as strong this day,
+as I was in the day that Moses sent me; as my strength was then, even so is
 my strength now for war,
 both to go out and come in.`" He continued in a solid and
 christian frame of mind to the last period of his life,
 which was terminated the 26th of 2nd month O.S. commonly called April,
-in the 82nd year his age, at his house at Hertford.
+in the 82nd year of his age, at his house at Hertford.
 He left behind in writing,
 an epistle of weighty counsel to his children and grandchildren,
 written scarce two months before his death, as followeth:
@@ -666,7 +667,7 @@ Dear Children,
 I must leave you in a wicked age,
 but commend you to the measure of the grace of God in your inward parts,
 which you have received by Jesus Christ; and as you love it,
-and mind the teachings of it, you,
+and mind the teachings of it, you
 will find it a counsellor to instruct you in the way everlasting,
 and preserve you out of the ways of the ungodly.
 
@@ -674,7 +675,7 @@ I have seen much in my days, and I always observed,
 that the fear of the Lord God proved the best portion,
 and those that walked in it were the only happy people,
 both in this life (while they continued faithful) and when they come to die,
-though they meet, with many hardships in their passage.
+though they meet with many hardships in their passage.
 By experience I can speak it,
 that the ways of holiness afford more true comfort and peace to the upright soul,
 than the greatest pleasures this world can afford; the former reaches the heart and soul,

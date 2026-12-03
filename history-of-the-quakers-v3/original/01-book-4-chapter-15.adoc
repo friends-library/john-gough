@@ -93,7 +93,7 @@ etc. is made an occasion to persecute many of us
 for our religious meetings more severely than formerly,
 
 We do solemnly declare, that `'tis known to the Divine Majesty,
-and the all-seeing wisdom whereby king`'s reign and princes decree justice,
+and the all-seeing wisdom whereby kings reign and princes decree justice,
 that our manifold, extreme and continued sufferings, being only on a religious account,
 have not been the least motive or provocation to us to desire, much less to contrive,
 the least hurt either to thy person or government,
@@ -153,10 +153,10 @@ to lie at the door of a prince professing the tender and compassionate religion 
 
 Although the king (who did not naturally delight in cruelty) seemed
 affected with this exhibition of unreasonable and unmerited sufferings,
-and after George Whitehead, A. Parker, G, Latey and F. Camfield, who presented it,
+and after George Whitehead, A. Parker, G. Latey and F. Camfield, who presented it,
 were withdrawn,
 expressed himself (as they were informed) to one of his courtiers standing by;
-What shall we do for this people,
+"`What shall we do for this people,
 the prisons are full of them?`" The party to whom he addressed this query,
 to divert his attention therefrom, drew him into conversation upon some other topic,
 so that little or no relaxation of the oppressive measures resulted from this address,
@@ -230,7 +230,7 @@ established for edification;
 to prevent the hurt and wounding the peace of mind
 naturally resulting from unedifying disputes,
 used christian endeavours to reclaim them,
-by calm reasoning to convince them of the prejudicial consequence
+by calm reasoning to convince them of the prejudicial consequences
 of their litigious proceedings to themselves and to the society,
 by earnest entreaties to return to a state of greater humility and nearer
 unity with the body of which they professed themselves members;
@@ -243,7 +243,7 @@ to be leaders of a party in the wrong,
 than to lose their distinction by ranking again with a society,
 amongst whom the superior qualifications of many members in capacity
 and virtue might involve them amongst the common mass,
-and with whom their credits, they imagined, was impaired;
+and with whom their credit, they imagined, was impaired;
 so that they treated all the well-meant endeavours of their best friends,
 for their own and the general good, with contempt,
 and persisted in their opposition with a spirit which threatened an open breach;
@@ -304,7 +304,7 @@ opposition to the introduction of regularity and good order into the society,
 they besought them, with an affectionate tenderness,
 to return to that love and pacific disposition,
 which cements the community in union and mutual benevolence; but still,
-all endeavours paving ineffectual to reclaim them,
+all endeavours proving ineffectual to reclaim them,
 and they obstinately persisting in their opposition, this meeting also,
 enlarged by the attendance of elders and unprejudiced members from several parts,
 confirmed the judgment of the former, which disturbed the opponents so far,
@@ -336,7 +336,7 @@ In which, with his usual clearness and strength of reasoning,
 he vindicated the discipline established amongst this people against those,
 who accuse them of confusion and disorder on one hand,
 and such as calumniate them with tyranny and imposition on the other:
-He drew upon himself much reproach which and invective from these separatists,
+He drew upon himself much reproach and invective from these separatists,
 who imagined his work was pointed at their dissent,
 and found his arguments too conclusive to answer.
 They called his sincerity in his profession in question,
@@ -442,7 +442,7 @@ that he had before given earnest for his passage in the stage coach home,
 and was not willing to lose it.
 
 This book of his did not pass unanswered, Thomas Elwood published a reply,
-under the title [.book-title]#An Antidote Against the Infection of William Roger`'s Book,#
+under the title [.book-title]#An Antidote Against the Infection of William Rogers`'s Book,#
 miscalled the [.book-title]#Christian Quaker,# answering it paragraphically.
 To which it doth not appear that any rejoinder was ever given.
 George Whitehead also published remarks upon it, in a piece,
@@ -478,7 +478,7 @@ doth not by his Spirit lead any into confusion and disorder;
 but that they who walk in the light, as he is in the light,
 have fellowship one with another; that therefore the only rational ground of dissent,
 as following the leadings of the Spirit, without regarding the prescriptions of men,
-must be, because these prescriptions are opposite to, or in consistent with,
+must be, because these prescriptions are opposite to, or inconsistent with,
 the dictates of the Spirit of God;
 that the scriptures of truth are allowed to be written by holy men of old,
 as they were inspired by the Holy Ghost, and this Spirit is not inconsistent with itself;
@@ -630,7 +630,7 @@ who were ranked in the vanquished party, had little room to hope for ease.
 The Quakers renewed their application for relief from their grievous sufferings,
 but with no better success than before;
 the informers and persecuting magistrates assuming
-new spirit from Suffering`'s the late executions,
+new spirit from the late executions,
 and pretending fresh occasion from the discovery of the late plot,
 continued to persecute them by all the variety of penal laws.
 
@@ -715,8 +715,8 @@ of a penny he would make it cost them 5£. a man;
 upon which they swept away all they could find.
 The sufferer, his wife, children, and servants were constrained to lodge at other houses,
 having neither bed nor bed clothes left,
-by which they and their children contracted great colds, it being in the depth winter.
-The goods were taken to Warner, informer,
+by which they and their children contracted great colds, it being in the depth of winter.
+The goods taken at this time were valued at upwards of 8£. 10s. and sold to Warner, informer,
 for 2£. 2s. 6d. At last this society was relieved from Smith`'s
 persecution by an order of king James to the justices of Leicestershire
 to give no sort of countenance to him or his prosecutions.
@@ -790,7 +790,7 @@ and the prisons to be crowded with fresh prisoners of this society,
 in addition to those already confined.
 To detain the reader with a detail of all the particular instances of
 oppression they underwent appearing a needless repetition of similar cases,
-after a recital of so many preceding, I shalt content myself with a few notes, as before,
+after a recital of so many preceding, I shall content myself with a few notes, as before,
 in confirmation of this general account thereof.
 
 This year died William Bennet of Woodbridge in Suffolk,
@@ -848,12 +848,12 @@ and for his good behaviour, for his refusal he was committed,
 and brought with others upon his trial before Christopher Melton, chairman:
 He pleaded his cause with so much force of reason,
 that the jury brought in their verdict not guilty.
-At the jury which the chairman being displeased,
+At which the chairman being displeased,
 persuaded them to return and alter their verdict,
 upon which they brought him in guilty of being present at an unlawful assembly:
 The chairman ordered William to be carried to Ipswich the same day in order to be fined,
 it being the sharpest time of that winter, so remarkable for extremity of cold;
-in going thither he received much wet, coming it snowing hard all the way;
+in going thither he received much wet, it snowing hard all the way;
 and coming thither late, and many other prisoners with him,
 for want of a bed he was obliged to sit up all night in that wet cold condition,
 which so weakened him, who was naturally of a tender constitution,
@@ -872,7 +872,7 @@ till as many others had done,
 he fell a sacrifice to the vindictive temper of partial magistrates,
 and the forced construction of unequal laws;
 for the hardship of his unmerited imprisonment,
-put a period to his existence in the body the 23rd or the 4th month, 1684.
+put a period to his existence in the body the 23rd of the 4th month, 1684.
 
 Equally remarkable were the repeated and severe sufferings of Thomas Stordy,
 of Moorehouse in Cumberland, who also laid down his life in this year in Carlisle jail,
@@ -913,14 +913,14 @@ Thomas Stordy was first imprisoned in the general imprisonment in 1660,
 for declining to take the oath of allegiance, and detained in prison nine weeks.
 We have already seen his illegal imprisonment at Carlisle in 1662,
 and his condemnation in a premunire,
-under which he was detained a close prisoner ten years from Carlisle,
+under which he was detained a close prisoner ten years from
 his wife and family, until he was released by the king`'s aforesaid declaration in 1672:
 His real estate was recovered through the intercession of Charles Howard earl of Carlisle;
 but his personal estate entirely lost; and as if his imprisonment,
 and the loss of his substance was not a sufficient
 gratification of the enmity of the persecutors,
 in the year 1670, whilst lying under this confinement, now of eight years duration,
-a warrant was granted against his goods and chattles
+a warrant was granted against his goods and chattels
 for a fine of 20£. 10s. upon the conventicle act,
 for a meeting at Moorhouse.
 Thus was an honest respectable citizen harassed by prosecution upon prosecution,

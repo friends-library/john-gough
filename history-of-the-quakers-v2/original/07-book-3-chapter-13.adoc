@@ -9,7 +9,7 @@
 * 1+++.+++ The Dutch War
 * 2+++.+++ A depopulating Pestilence
 * More than one hundred and twenty condemned to Transportation in London
-* An Embargo laid on the Shippings in order to oblige the Masters to transport the Prisoners
+* An Embargo laid on the Shipping in order to oblige the Masters to transport the Prisoners
 * Fifty-five taken from Newgate to be transported
 * The Plague breaks out in the Ship and carries off twenty-seven of the Prisoners
 * The Ship taken by a Dutch Privateer, and the surviving Prisoners set at liberty
@@ -61,7 +61,7 @@ because of the judgments that were coming upon her
 inhabitants for their wickedness and persecutions,
 he saith, "`The Lord had spoken in him concerning the inhabitants,
 The people are too many, I will thin them, I will thin them!`"
-Further, That an overflowing scourge,
+Further, "`That an overflowing scourge,
 yea even a great and terrible judgment was to come upon the land,
 and that many in it should fall and be taken away.`"
 
@@ -91,7 +91,7 @@ Bristol 15th 9mo 1664.
 --
 
 Yet whilst these rigorous measures were thus rigorously executed,
-for forcing uniformity in the age: religion,
+for forcing uniformity in religion,
 true religion perhaps was never less cultivated or promoted than at this time,
 by the ruling party.
 The manners of the age were corrupt and immoral to a scandalous degree.
@@ -99,7 +99,7 @@ Through the example of their superiors, and the pliant doctrine of their teacher
 adapted to flatter the great,
 and in general more pointed against nonconformity than vice,
 "`the common people (says Neale) gave themselves up to drunkenness, profane swearing,
-gaming lewdness, and all kinds of debauchery,
+gaming, lewdness, and all kinds of debauchery,
 which brought down the judgments of heaven upon the nation.`"^
 footnote:[Neale, vol. 2. p. 651.]
 
@@ -147,7 +147,7 @@ and none could be certain, whose turn it would be next,
 or whether himself had many days to live: yet such was either the hardness of heart,
 or the mistaken persuasion of their doing well, in the persecuting magistrates,
 that unawed by these symptoms of divine displeasure,
-not softened to companion by the common calamity,
+not softened to compassion by the common calamity,
 they proceeded for a season to carry this conventicle act into force,
 by increasing the number of Quaker prisoners and exiles,
 as if nothing extraordinary had fallen out.
@@ -229,7 +229,7 @@ the bills of mortality in London amounted to upwards of 3000,
 and in the next week to 4030,
 and went on increasing till in the month of September
 they increased to upwards of 7000 in the week.
-Persecution not withstanding continued, and the meetings to be disturbed as before.
+Persecution notwithstanding continued, and the meetings to be disturbed as before.
 As this destructive pestilence was esteemed to be a sore and heavy judgment on a wicked,
 profane and persecuting generation,
 who had long sported themselves in oppressing the innocent,
@@ -286,7 +286,7 @@ so that this people in the city of London had a respite of some years,
 wherein they were suffered to hold their meetings with less disturbance.
 
 Amongst the great numbers who laid down their lives in prison in the course of this year,
-was Samuel Fisher, with whom the reader hath before made acquainted;
+was Samuel Fisher, with whom the reader hath been before made acquainted;
 that he was a man of great parts and literature, formerly a preacher at Lydd in Kent,
 but voluntarily relinquished his benefice of near two hundred pounds per annum,
 and joined in society with the baptists.
@@ -346,7 +346,7 @@ some of the more temperate and prudent magistrates must have released him.
 In 1660, being at a meeting at Deal, after the insurrection of the fifth-monarchy men,
 several armed men and others rushed in,
 and took thence Joseph Fuce and twenty-three others;
-they were the fifth all committed to Sandown castle,
+they were all committed to Sandown castle,
 and there kept several days and nights,
 their friends not being allowed to bring them either food, to eat, or straw to lie on.
 Afterwards he and another friend were removed to Dover castle,

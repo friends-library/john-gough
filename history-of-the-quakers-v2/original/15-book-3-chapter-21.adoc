@@ -37,7 +37,7 @@ This power and influence they have uniformly exerted,
 rivalling popish ecclesiastics in the darkest ages,
 to prevent the introduction of any other doctrines
 than those themselves have adopted and taught;
-but particularly such as to prevent are adverse to their interest and authority;
+but particularly such as are adverse to their interest and authority;
 so that through the awe with which the generality of people regarded these teachers,
 they were deterred from attending to or receiving any doctrines different from theirs,
 and the more so still from the observation of the unfeeling cruelty,
@@ -163,7 +163,7 @@ About three days after several vessels came into the road;
 but all refused to carry the prisoners.
 The soldiers endeavoured to force them on board the ship of Anthony Nicholson,
 of Whitehaven; but he strenuously opposed it, insisting that he would carry no prisoners,
-except they would send a guard of soldiers, and money masters,
+except they would send a guard of soldiers, and money
 to maintain both the prisoners and them,
 and also to signify in writing the crime laid to their charge.
 However, on the 18th, about midnight, four of the prisoners, viz. William Callow,
@@ -195,7 +195,7 @@ Sir,
 You are hereby required to take back in your own vessel, the prisoners called Quakers,
 which you brought against their voluntary consent out of the Isle of Man,
 and them to put on shore on the said island, to follow their necessary occasions;
-of which you may not sail at your peril.
+of which you may not fail at your peril.
 
 [.signed-section-context-close]
 Dated the 27th of September, 1665
@@ -222,10 +222,10 @@ for liberty to return to their places of residence and lawful occupations,
 Crossthwaite carried the two women back to the island,
 where they were again shut up in prison.
 
-These two men after long attendance upon the Earl of Derby, were by him referred to shop,
+These two men after long attendance upon the Earl of Derby, were by him referred
 to the bishop, to whom (after some time coming to Knowlesly Hall in Lancashire,
 the said earl`'s seat) they got admittance,
-and had a long conference with bishop and him and the dean,
+and had a long conference with him and the dean,
 wherein they endeavoured to move him to compassionate their case,
 and give an order for their return to their wives and children,
 and to their honest labour at home;
@@ -268,7 +268,7 @@ that if I can persuade my lord to the contrary, you shall not go again to the is
 [.discourse-part]
 _Answer._
 Indeed we expect no better from the spirit of persecution in any whomsoever;
-but thou art contrary to the spirit of Christ, who laid,
+but thou art contrary to the spirit of Christ, who said,
 do unto all men as you would be done unto,
 who taught to love our enemies and not to persecute.
 
@@ -285,7 +285,7 @@ I would fain know what is?
 After their ineffectual conference, these exiles returned into Cumberland;
 and although they could not obtain the earl`'s or bishop`'s permission to return home,
 the distressed state of their families, in their absence,
-from which they had forcibly separated, determined them at any risk to return to them,
+from which they had been forcibly separated, determined them at any risk to return to them,
 and accordingly they took shipping again for the island;
 but before they could get on shore,
 the master of the vessel received orders not to suffer them to land;
@@ -325,11 +325,11 @@ or even being brought to a legal trial.
 Upon their being landed again in England, William Callow went into Lancashire,
 and renewed his application to the earl, for his permission to return home,
 but with no better success than before: Wherefore he went to London,
-William represented his case to the Duke of York and Prince Rupert,
+and represented his case to the Duke of York and Prince Rupert,
 the latter of whom compassionated it so far, as to intercede by letter in his behalf,
 wherein, after reciting the account he had of his character,
 as a quiet inoffensive person, he presumes,
-that if there was nothing solicits the more against him than his being a Quaker,
+that if there was nothing more against him than his being a Quaker,
 the earl might be inclined to restore him and his family to their ancient possessions,
 and to prevail upon him to do so (he says) was the reason troubling him with that application.
 But even this powerful solicitation proved less effectual with the earl,
@@ -394,7 +394,7 @@ persons into conformity against their consciences,
 or leave them in danger of starving and perishing in jail.
 And William Callow, who upon the receipt of this affecting intelligence,
 determined at all events if possible to visit his wife in her weak and distressed condition,
-and endeavour to give her such relief as Callow was in his power,
+and endeavour to give her such relief as was in his power,
 accordingly returned home, where, although he found his wife in a weak condition,
 as he expected, he was not suffered to give her any effectual assistance;
 for the very day he came home he was sent to prison by order of the bishop,
@@ -402,10 +402,10 @@ where he was detained seven days, and then put on board a vessel again,
 and sent off to England.
 He then wrote a moving account of his hard usage to the Earl of Derby,
 and waited personally upon him with it; but he turned a deaf ear to his complaints,
-resisted to receive his paper, and dismissed him with this rude answer,
+refused to receive his paper, and dismissed him with this rude answer,
 "`If he would not conform, he should not return to poison his island.`"
 The bishop had before used the like argument in defence
-of his persistance in refusing them liberty return,
+of his persistance in refusing them liberty to return,
 alleging, if they had their liberty, they would corrupt all the neighbours about them.
 To which they answered, "`Nay, we would not corrupt them, they are corrupted enough,
 swearers, liars, whoremongers, are all corrupted.`"
@@ -495,7 +495,7 @@ that +++[+++stripped of all their property]
 they were like to be burdensome to the King`'s subjects in these parts,
 if they should be permitted to settle--that they had been banished out of the island,
 the place of their habitation, without any legal proceedings, that do any way appear,
-and not lent or confined to any certain place of banishment by any legal authority,
+and not sent or confined to any certain place of banishment by any legal authority,
 but turned out as vagabonds to the wide world,
 to the scandal of the laws and the King`'s government.
 
@@ -503,7 +503,7 @@ Finding that both from England and Ireland the banished were continually sent
 back with a censure of the illegality and unreasonableness of their proceedings,
 in order to free themselves from the like trouble and reproach for the future,
 they determined to transport William Callow to Virginia by a London ship,
-then anchor in Ramsey Bay, bound thither, of which Ralph Harwood was master.
+then at anchor in Ramsey Bay, bound thither, of which Ralph Harwood was master.
 On the 1st of September an order was sent to captain Ascough to
 send William Callow under the conduct of a soldier to the governor,
 who upon his appearance inquired of him, if he was willing to go to Virginia?
@@ -528,9 +528,9 @@ against which the governor had little farther to advance than,
 I do I will answer it,`" he ordered the soldiers to take him away,
 upon which two of them, taking each an arm, haled him to the boat,
 and then left him on shipboard.
-When he was put on board, the sailors aboard the refused to go the voyage,
+When he was put on board, the sailors refused to go the voyage,
 if he was to be carried with them, saying,
-they never heard of a ship refuse to which carried
+they never heard of a ship which carried
 Quakers against their will that ever prospered.
 Whereupon the master promised them, that he would carry him no further than Ireland,
 and accordingly the next day set him on shore about forty miles north of Dublin.

@@ -62,8 +62,8 @@ and virulent disputations like to blow them up to a flame.
 In this state of the nation it was deemed inexpedient to proceed to a new election.
 Wherefore the king went in the usual form and state,
 and opened the session with a speech from the throne.
-After the usual form cf returning the king thanks for his speech,
-a bill was brought in and pasted, whereby the lords and commons,
+After the usual form of returning the king thanks for his speech,
+a bill was brought in and passed, whereby the lords and commons,
 now sitting at Westminster,
 were declared to be a parliament to all intents and purposes.
 
@@ -73,13 +73,13 @@ proceeded to the enacting such laws as appeared requisite
 to attain the ends of the revolution.
 As the fears and aversion of the protestant subjects to popery had given rise to a coalition,
 which brought about this revolution,
-the first attempt of the parliament was to an attempt strengthen this coalition,
+the first attempt of the parliament was to strengthen this coalition,
 in uniting the protestants of the different denominations in stronger bands of alliance
 against their common adversaries and attaching them closely to the present government,
 by taking away the sacramental test (so called ) and making
 room for all protestants to be admitted to offices,
 who might be found qualified; but this bill was rejected by the lords.
-This attempt in favour, of the dissenters being supposed to be promoted by the king,
+This attempt in favour of the dissenters being supposed to be promoted by the king,
 augmented the prejudices of the high-church men against him.
 
 The next measure in favour of dissenters was attended with better success,
@@ -155,7 +155,7 @@ testament to be given by divine inspiration.`"
 Which Sir Thomas Clarges took into the house,
 and moved in the committee of the whole house,
 that this last proposed confession of faith be inserted in the place of the former;
-where upon the friends in waiting, George Whitehead, John Vaughton,
+whereupon the friends in waiting, George Whitehead, John Vaughton,
 William Mead and John Osgood were called in and examined, and gave them,
 or the moderate part, full satisfaction as to their belief in these points,
 which was conducive to gain the end of their attendance,
@@ -177,7 +177,7 @@ that I will be true and faithful to king William and queen Mary.
 And I solemnly profess and declare, that I do from my heart abhor, detest and renounce,
 as impious and heretical, that damnable doctrine and position,
 that princes excommunicated, or deprived by the pope,
-or any authority of the Fee of Rome,
+or any authority of the See of Rome,
 may be deposed or murdered by their subjects or any other whatsoever.
 And I do declare that no foreign prince, person, prelate, state or potentate hath,
 or ought to have, any power, jurisdiction, superiority, preeminence or authority,
@@ -256,7 +256,7 @@ on the 17th of 5mo. O. S. commonly called July, two justices with constables,
 and armed soldiers,
 came to the meeting at Mile-end-green and placed a guard at each gate:
 After some time Alexander Parker stood up to speak, beginning with these words,
-"`In the name of the Lord, upon which one of the justices rushed into the meeting,
+"`In the name of the Lord,`" upon which one of the justices rushed into the meeting,
 profanely crying out,
 "`In the name of the devil pluck that fellow down,`" which was presently done.^
 footnote:[[.book-title]#Besse, vol. 1.# p. 393.]
@@ -284,7 +284,7 @@ under strong suspicions of being disaffected to the present government,
 and involved him in a series of troublesome prosecutions during the course of this year:
 The intelligence of William Popple in his letter, that he had many powerful enemies,
 seems confirmed by the sequel, for he was again brought before the privy council,
-upon an accusation.
+upon an accusation
 of holding a correspondence with the late king:
 Upon their requiring sureties for his appearance, he appealed to king William himself,
 who, after a conference of near two hours, inclined to acquit him; but,
@@ -298,7 +298,7 @@ during his absence to form a conspiracy in favour of the abdicated monarch:
 This conspiracy, originally formed in Scotland,
 was discovered about the time of the king`'s departure for Ireland,
 upon which a proclamation was
-issued out by the queen, foreseeing, not only those immediately engaged therein,
+issued out by the queen, for seizing, not only those immediately engaged therein,
 but such also as lay under suspicion of being zealous partisans of the late king,
 and amongst others William Penn; who,
 with divers lords and others to the number of eighteen,
@@ -482,7 +482,7 @@ He was again imprisoned at Wakefield in the said county in 1665.
 He went to Ireland a second time in company with George Fox in 1669,
 where their service was conducive to the strengthening of many,
 their meetings being held and their ministry exercised under
-the sense of`' the divine power and presence.
+the sense of the divine power and presence.
 
 After his return he continued his ministerial labours
 for some time about his native county:
@@ -659,13 +659,13 @@ As It Is Held Forth and Preached by the People Called in Scorn Quakers.#
 Dedicated to King Charles II, 1675, the 28th year of his age.
 
 [.numbered]
-9+++.+++ A dispute between John Lestey, Alexander Sheriff P. Gelly,
+9+++.+++ A dispute between John Lesley, Alexander Sheriff P. Gelly,
 called students of divinity, at Aberdeen, and Robert Barclay and George Keith, 1679,
 
 [.numbered]
 10+++.+++ [.book-title]#Quakerism confirmed.#
 A vindication of the chief doctrines and principles of the Quakers,
-from the objections of the students of divinity 1690
+from the objections of the students of divinity
 (so called) of Aberdeen, in their book, entitled [.book-title]#Quakerism Canvassed,# 1676.
 
 [.numbered]
@@ -791,7 +791,7 @@ which bringeth salvation, and hath appeared to all men,
 teacheth to deny ungodliness and worldly lusts; and to live soberly,
 righteously and godly in this present world.`"
 And although esteemed a fool as to the wisdom that is from beneath,
-he was richly replenished with that wisdom which is from above, which is sure, peaceable,
+he was richly replenished with that wisdom which is from above, which is pure, peaceable,
 gentle and easy to be entreated, without partiality and without hypocrisy; full of mercy,
 and full of good fruits;
 and I am persuaded many have indulged their pride in ridiculing and censuring him,
@@ -818,7 +818,7 @@ and was commissioned to preach it to others.
 In the year 1654 he travelled to London,
 from whence in company with Miles Halhead he went to Bristol;
 and thence westward towards Exeter:
-But numbers being discontented at the time with Oliver
+But numbers being discontented at this time with Oliver
 Cromwell`'s usurpation of the government,
 encouraged the party called cavaliers to attempt an insurrection in the west,
 which was soon quashed;
@@ -874,7 +874,7 @@ in the exercise of his ministry;
 and although he escaped imprisonment for some time after this,
 he did not escape out of the reach of the informers, when they were set to work;
 for in the 12th month 1681 was the funeral of Benjamin Growden,
-a man well be loved of his neighbours, many of whom attending his funeral,
+a man well beloved of his neighbours, many of whom attending his funeral,
 Thomas Salthouse addressed them in a brief exhortation suitable to the occasion,
 i.e. to seriousness and sobriety, reminding them of the certainty of death and judgment,
 and a retribution according to their works, etc.

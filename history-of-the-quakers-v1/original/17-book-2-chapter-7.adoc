@@ -144,7 +144,7 @@ so that his family were constrained to remove, and carry off his stock at a day`
 to his great detriment.
 And these, as well as the former, were detained in prison till the ensuing assizes,
 in the month called July, 1655, when they were all brought before Edward Atkins,
-Judge of Assize, before, whom they passed under a long examination,
+Judge of Assize, before whom they passed under a long examination,
 for it cannot be properly termed a trial,
 there being nothing against them to found an indictment upon,
 nor any living witness produced only an information exhibited by the Clerk,
@@ -225,11 +225,11 @@ If you will not put in bond, which I think is very reasonable, take him away.
 F.E. For my behaviour, if there be any here that can accuse me,
 I would have you countrymen to speak, any of you;
 if not let all the poor people in Wellingborough, and the towns thereabout,
-and those in Northampton, whom I have employed for those 15 or 1 6 years, in carding,
+and those in Northampton, whom I have employed for those 15 or 16 years, in carding,
 spinning, dying, and weaving, declare what my behaviour has been towards them or others:
 For, till I was cast into prison, I employed more poor people at work about wool,
 than any one man in this country doth;
-yet not withstanding what I have done and still do,
+yet notwithstanding what I have done and still do,
 I may not have the benefit of the law, as all malefactors here have.
 Judge.
 Take him away.]
@@ -246,15 +246,15 @@ of the magistrates of this county about the same time;
 being concerned to exhort the inhabitants of Daventry to repentance,
 he was for this office of christian charity sent to prison by a Justice, of whom,
 when Thomas required by what law he proceeded, he received for answer,
-by the law that faith all Quakers must go to prison.
+by the law that saith all Quakers must go to prison.
 On this ill-founded committal he was detained in prison thirteen weeks,
 till the sessions at which he was released, and then sent out of the county:
-Returning soon after to a meeting at Ilham,
-he was taken thence and by two Committed Justices committed to Bridewell as a vagrant,
+Returning soon after to a meeting at Isham,
+he was taken thence and by two Justices committed to Bridewell as a vagrant,
 where he was cruelly whipped, and endured much hardship,
 being not suffered to purchase necessaries for his money.
 
-These arbitrary proceedings and severity of the magistrates incited Edward
+These arbitrary proceedings and severities of the magistrates incited Edward
 Burrough by letter to apply to the Protector to put a stop thereto,
 wherein he reminded him of his vows in the day of his distress;
 and that he suffered cruelty, oppression and tyranny to be practised in his name,
@@ -276,7 +276,7 @@ and probably in violation of the convictions of his own conscience he
 suffered and connived at the severe persecution of this unoffending society,
 is not easy perhaps to determine at this day.
 Mosheim writes that "`He entertained uneasy apprehensions concerning them;
-and in his first thoughts formed a resolution to suppress, their rising community;
+and in his first thoughts formed a resolution to suppress their rising community;
 but when he perceived that they treated with contempt both his promises and threatenings,
 and were in effect too powerful, or too headstrong to yield to either,
 he prudently abstained from force.`"
@@ -338,14 +338,14 @@ which they expected to share amongst them, wrested out of their hands,
 and usurped by one man; who was therefore odious to them as the most perfidious of men,
 and the great betrayer of the public cause.
 
-Amongst the malcontents John Lilburn was one or the foremost to oppose his usurpation.
+Amongst the malcontents John Lilburn was one of the foremost to oppose his usurpation.
 This man, originally a book-binder in London,
 ranked early with the assertors of civil and religious liberty on the broadest base.
 In his efforts in this cause, the ardency of his zeal,
 and the inflexibility of his temper,
 rendered him obnoxious to punishment or prosecution under
 the different successive governments of this age.
-First, in the year 1637 he suffered under the petulant tyrants of archbishop Laud,
+First, in the year 1637 he suffered under the petulant tyranny of archbishop Laud,
 being accused before the Star-chamber for publishing and dispersing seditious pamphlets,
 when refusing to take an oath to answer to interrogatories,
 as being a violation of the privilege of Englishmen, secured by magna charta,
@@ -391,8 +391,8 @@ with invincible constancy he maintained his sentiments, and pleaded his cause; s
 notwithstanding powerful exertions to prevail on the jury to bring him in guilty,
 he was acquitted, and after some time regained his liberty.
 Again, when Oliver Cromwell had usurped the supremacy,
-this zealous Prosecuted partisan of liberty rose against his usurpation,
-Oliver both by word and writing exerted himself in representing
+this zealous partisan of liberty rose against his usurpation,
+and both by word and writing exerted himself in representing
 to the public the treachery and tyranny of his proceedings,
 whereby Cromwell, being both provoked and alarmed,
 in the apprehension of the danger of his credit and
@@ -463,7 +463,7 @@ After he had lain some time in Dover Castle, Cromwell seemed inclined to release
 on condition of signing an engagement not to draw a sword against his Government;
 but being not yet so far convinced, as to believe the use of the sword unlawful,
 nor perfectly approving of that point of self-denial,
-he refuted to purchase his liberty on this condition.
+he refused to purchase his liberty on this condition.
 However, persevering in fidelity to that knowledge of duty he had already attained to,
 he became in process of time,
 so fully convinced of the unlawfulness of war under the Gospel dispensation,
@@ -561,7 +561,7 @@ or absurd.
 +++[+++A general charge unsupported by any matter of fact.]
 
 [.numbered]
-3+++.+++ For acting against a,
+3+++.+++ For acting against a
 late proclamation prohibiting the disturbing of ministers
 and other Christians in their assemblies.
 +++[+++It is observeable that the meeting was of their appointment,

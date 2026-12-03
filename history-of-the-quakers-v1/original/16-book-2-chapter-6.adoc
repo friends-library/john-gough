@@ -20,7 +20,7 @@
 Richard Hubberthorn coming into Norfolk, at Wymondham,
 feeling a Christian concern to exhort the congregation in the steeple-house there,
 after the priest had ended his sermon, was committed to Bridewell,
-and from thence the next day to Norwich castle, where Norfolk,
+and from thence the next day to Norwich castle, where
 he was lodged in a very incommodious prison, being a poor hole in a cross wall,
 and there detained till the time of the sessions.
 On his appearance there, the justices waving the original cause of his commitment,
@@ -79,7 +79,7 @@ Amongst numbers who were convinced in those parts by these able ministers of the
 Richard Hubberthorn and George Whitehead, was Captain John Laurence,
 (and most of his family) who having been a member of some meeting of consequence,
 of an independent congregation at Norwich,
-was summoned to their meeting in the leaving parish church, called George`'s of Tombland,
+was summoned to their meeting in the parish church, called George`'s of Tombland,
 to answer their charge against him for leaving their communion;
 and he being disposed to appear was accompanied by George Whitehead.
 The charge against him was in effect, His forsaking their church or communion;
@@ -130,7 +130,7 @@ and in process of time became serviceable members and ministers among them.
 
 On the 30th of the month called July 1655, George Whitehead,
 John Harwood and Richard Clayton passing through Buers, a town in Suffolk,
-the said Richard Clayton did fix a papers on the door of the Steeple-house there,
+the said Richard Clayton did fix a paper on the door of the Steeple-house there,
 being as follows, viz.^
 footnote:[George Whitehead`'s [.book-title]#Journal#, p. 60, 62]
 
@@ -140,7 +140,7 @@ footnote:[George Whitehead`'s [.book-title]#Journal#, p. 60, 62]
 If you do set up such ministers as seek for their gain from their quarter,
 you set up such as the prophet Isaiah disapproves of,
 Isa. 56:11 And you that do set up such as bear rule by their means,
-you set up such as the prophet Jeremiah and this Lord disapprove, Jer.
+you set up such as the prophet Jeremiah and the Lord disapprove, Jer.
 4+++.+++ And you that set up such as seek for wool and make a prey upon the people,
 you set up such as the prophet Ezekiel disapproves of,
 Ez. 34. And you that set up hirelings, you set up such as Micah disapproves of,
@@ -180,7 +180,7 @@ were indicted as common disturbers of the magistrates and ministers.
 The justices who committed them were their sole accusers, and incensed against them;
 and an ignorant jury being empaneled,
 by direction of the court presently found them guilty;
-where upon they were fined twenty nobles each, and recommitted to prison till payment.
+whereupon they were fined twenty nobles each, and recommitted to prison till payment.
 George Fox of Chasefield, commonly called George Fox the younger,
 to distinguish him from the other of that name, being present at the trial,
 and observing the prejudice expressed by justice Gurdon against the prisoners,
@@ -214,7 +214,7 @@ while he suffered, and for his gain promoted these disorders,
 made high pretensions to religion;
 and on the day called Sunday would summon his prisoners together,
 pretend to give them instruction, and exercise a kind of devotion among them:
-for which in consistency of conduct, and fruits so opposite to religion,
+for which inconsistency of conduct, and fruits so opposite to religion,
 being charged with hypocrisy, his daughter exclaimed,
 "`What! do you call my father a hypocrite, who hath been a saint these forty years!`"^
 footnote:[George Whitehead`'s [.book-title]#Journal# p. 80-81]
@@ -301,7 +301,7 @@ footnote:[George Whitehead`'s [.book-title]#Journal#, p. 93, 94.]
 Thursday the 16th of October, at the Council at Whitehall.
 
 Ordered, by his Highness the Lord Protector, and the Council,
-that the Quakers imprisoned at Golchester in the county of Essex,
+that the Quakers imprisoned at Colchester in the county of Essex,
 and Edmundsbury and Ipswich in the county of Suffolk,
 be forthwith released and set at liberty.
 And it is referred to Sir Francis Russill to take care that the same be done accordingly;
@@ -344,7 +344,7 @@ Being low of stature, his bodily presence appeared contemptible,
 which increased the admiration of his excellent mental qualities,
 in those who could view him through the medium of cool judgment,
 divested of envy and prejudice; for in the person of the apparently despicable lad,
-were concealed wisdom and understanding of age and experience,
+were concealed the wisdom and understanding of age and experience,
 the affecting preacher and able disputant;
 being always ready to give a reason of the hope that was in him,
 and maintained the doctrines which he preached against their opposers.
@@ -396,9 +396,9 @@ but by their fruits they too often manifested their
 humiliation to be but voluntary humility,
 their praying will-worship, and their fasting the fast of the hypocrite.
 The day of humiliation giving no interruption to the pursuit of their ambitious views;
-their praying, performed in, an unforgiving spirit,
-discovered in their vindictive disposition to all that opposed them, or thwarted.
-their measures and their fasting to be seen of men:
+their praying, performed in an unforgiving spirit,
+discovered in their vindictive disposition to all that opposed them, or thwarted
+their measures; and their fasting to be seen of men:
 on many other occasions as well as this proving them proper
 objects of the severe reprehension of the prophet Isaiah,
 delivered in the name of the Almighty to the Jews, "`Behold,
@@ -408,7 +408,7 @@ Is it such a fast as I have chosen, a day for a man to afflict his soul?
 Is it to bow down his head as a bulrush, and spread sackcloth and ashes under him?
 Wilt thou call this a fast or an acceptable day to the Lord?
 Is not this the fast that I have chosen: to loose the bands of wickedness,
-to undo the heavy burdens, to let the oppressed go free, and that ye break, every yoke?`"
+to undo the heavy burdens, to let the oppressed go free, and that ye break every yoke?`"
 Isaiah 58:4-6.]
 on purpose to pray against the spreading of error,
 by which they meant the doctrine of the people called Quakers.
@@ -445,7 +445,7 @@ at his next appearance his manacles were taken off.
 The accusations brought against him were,
 That in a riotous manner he did enter into the parish church of Great Coggeshall,
 that he there did stand and told the minister he blasphemed and spoke falsely,
-using many other reproachful words again him:
+using many other reproachful words against him:
 And that he could not give a good account where he was last settled,
 or of his life or conversation, appearing to be an idle person.
 He was also accused with contempt of the magistracy and ministry.
@@ -475,7 +475,7 @@ they found themselves under a difficulty to agree in their verdict.
 The judge and the clerk strove to wrest some expressions
 for their purpose from the foreman,
 which the others did not consent to,
-and himself as unwilling to answer their questions fully.
+and himself was unwilling to answer their questions fully.
 James Parnel was then made to withdraw, and being called in again,
 the judge fined him 40£. for contempt of the magistracy and ministry,
 and recommitted him to the same prison till he should pay the fine.

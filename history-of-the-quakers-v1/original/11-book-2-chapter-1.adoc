@@ -21,7 +21,7 @@ The parliament conceiving a jealousy of Oliver Cromwell`'s ambition,
 power and influence in the army;
 and having upon trivial grounds commenced and prosecuted
 a naval war against the Dutch with signal success,
-very plausibly insisted on the intolerable additional parliament,
+very plausibly insisted on the intolerable additional
 expence to which the nation was put,
 to maintain a land army (now no longer necessary)
 and urged the necessity of a reduction thereof.
@@ -97,7 +97,7 @@ but left him to the magistrates of the town, encouraging them to treat him with 
 He had hitherto been confined in the jailer`'s house so closely,
 that all his friends were denied access to him;
 but the day after an order was sent to the jailer to put him among the felons and murderers,
-in prison noisome and filthy to the last degree, where, contrary to all decency,
+in a prison noisome and filthy to the last degree, where, contrary to all decency,
 men and women were kept together,
 without any other convenience to ease nature than the room they were in;
 amongst a crew so unclean that one woman was almost eaten up with lice.
@@ -156,7 +156,7 @@ as exceeding in inhumanity that of the heathens, who having the apostle Paul in 
 refused him not the consolation of the visits of his friends and acquaintance.
 At length, however, Anthony Pearson got an opportunity, in company with the governor,
 to visit him in his dungeon and found his situation so disagreeable,
-George Fox and the place of his confinement of a smell so exceedingly offensive,
+and the place of his confinement of a smell so exceedingly offensive,
 that the governor exclaimed at the barbarity of the magistrates,
 and calling the jailers required securities for their good behaviour;
 and the under-jailer, who had treated George Fox with great cruelty,

@@ -1,7 +1,7 @@
 == Chapter VIII.
 
 [.chapter-synopsis]
-* Treaty of Aix-Ia-Chapelle
+* Treaty of Aix-la-Chapelle
 * The Quakers (so called) send R. Barclay`'s Apology to each of the Plenipotentiaries
 * Letter to the Ambassadors
 * Account of Benjamin Kidd
@@ -26,7 +26,8 @@ for the purpose of concluding a peace,
 to which all the powers at war sent their Plenipotentiaries.
 
 The people called Quakers in London (as had been done before at the treaty of Nimeguen)
-at the instance Simeon Warner resolved to send some of Barclay`'s apologies to Aix-la-Chapelle,
+at the instance of Simeon Warner resolved to send
+some of Robert Barclay`'s apologies to Aix-la-Chapelle,
 to be presented to the Plenipotentiaries of the several
 states assembled there for this purpose;
 and Jan Vander Werf of Amsterdam,
@@ -82,11 +83,11 @@ settling the tranquillity of Europe on a lasting foundation,
 and perpetuate the blessings of peace to the states you represent,
 and through them to the whole world.
 
-Signed in London on behalf of the aforesaid people, the 13th of 6th month called August,
+Signed in London on behalf of the aforesaid people, the 12th of 6th month called August,
 1748.
 
 [.signed-section-signature]
-Joseph Ollive, Jacob Hagen, Simeon Warner, John Hayward, David Barclay, Thomas Hyam.
+Joseph Ollive, Jacob Hagen, John Hayward, David Barclay, Simeon Warner, Thomas Hyam.
 
 --
 
@@ -127,7 +128,7 @@ as a man endued by the supreme dispenser of all good,
 with eminent qualifications for singular usefulness and service in the church.
 In the conducting of the discipline of the society manifesting peculiar abilities,
 and exerting them for the good of the body in great wisdom,
-being deep in religious experience, found in judgment, discreet and able in counsel,
+being deep in religious experience, sound in judgment, discreet and able in counsel,
 and zealous for the promotion of truth and righteousness in the earth.
 In the exercise of his ministry well qualified to divide the word of truth,
 and to unfold the mysteries of the gospel,
@@ -140,7 +141,8 @@ in his common conversation becomingly cheerful, but weighty and instructive;
 in his life and conduct an example of those virtues, which his doctrine recommended;
 peculiarly kind and fatherly towards his friends, he was greatly respected by them;
 compassionate to the poor and distressed; generous in his disposition;
-of good communicative; he was very serviceable and respectable amongst his neighbours;
+of good understanding in the affairs of life, and freely communicative;
+he was very serviceable and respectable amongst his neighbours;
 and generally beloved by persons of all ranks and denominations to whom he was known.
 
 Being a man of universal benevolence, and zealous to do good to all,
@@ -201,10 +203,10 @@ He died the 21st of 3rd month, 1751, aged about 59 years, a minister 38 years.
 
 In 1751, an act of parliament was passed in England,
 for adopting the new style instead of the old,
-which had hitherto been used in the British`' dominions.
+which had hitherto been used in the British dominions.
 The latter has been termed the Julian, from Julius Caesar,
 who to reduce the civil year nearly to an equality with the tropical,
-considered the year to consist of 365 days, and six hours, and therefore.
+considered the year to consist of 365 days, and six hours, and therefore
 ordered that to every fourth year one day should be added,
 and so make it consist of 366 days by adding one day to the month called February.
 But the true length of the year is computed to be 365 days 5 hours, 49 minutes nearly,
@@ -216,10 +218,10 @@ and this reformed calendar was thenceforward used by all those states,
 which owned the pope`'s supremacy, and termed the new style;
 while most of the protestant states continued the use of the former form of date,
 frequently for distinction adding O. S. signifying old style,
-and for the same reason such as used the Gregorian form would annex N. S. to the.
+and for the same reason such as used the Gregorian form would annex N. S. to the
 date.
 From 1572 to 1752, one day more had been anticipated,
-from which reason it was enacted that eleven day should be taken out of the calendar,
+from which reason it was enacted that eleven days should be taken out of the calendar,
 and the day after the 2nd of September, be called the 14th.
 
 In conformity to this alteration the meeting for sufferings in London drew up,
@@ -246,12 +248,12 @@ this meeting hath thought convenient to communicate unto you the following advic
 ====
 
 [.numbered]
-By the said act it is ordered and enacted, that, The "`supputation,
+1+++.+++ By the said act it is ordered and enacted, that, "`The supputation,
 according to which the year of our Lord beginneth on the 25th day of March,
 shall not be made use of from and after the last day of December, 1751,
 and that the first day of January next following the said last day of December,
 shall be reckoned, taken, deemed and accounted to be,
-the first day of the year of our Lord, 1752, and soon from time to time,
+the first day of the year of our Lord, 1752, and so on from time to time,
 the first day of January in every year which shall happen in time to come,
 shall be reckoned, taken, deemed and accounted to be the first day of the year,
 and that each new year, shall accordingly commence and begin to be reckoned,
@@ -413,7 +415,7 @@ respecting the honour of the one Almighty Being, the same yesterday, today,
 and forever, and as such, ought to be regarded by us,
 and by all the generations of those, who with the heart believe,
 as well as with the tongue confess, that the Lord he is God,
-and that there is none else besides him, Duet. 4:35. who hath declared,
+and that there is none else besides him, Deut. 4:35. who hath declared,
 "`I am the Lord, that is my name, and my glory will I not give to another,
 neither my praise to graven images,`" Isaiah 42:8.
 
@@ -587,7 +589,7 @@ exercise of mind in his religious researches.
 For in this early part of his youth,
 he felt the convictions of divine grace disquieting his mind,
 when he was tempted to commit evil in any degree, in word or in deed.
-Yet reluctant (as is the nature of man)t to take
+Yet reluctant (as is the nature of man) to take
 up the cross to his corrupt will and propensities,
 he strove to attain ease and peace, by silencing these disquieting convictions,
 and indulging his natural inclinations, which were not to gross evils,
@@ -707,7 +709,7 @@ some miles into the fields and over the common to look after his cattle,
 horses and sheep,
 both to fatigue him and straiten him for time to reach the meetings of his friends,
 to which he had two, three, four, sometimes six miles to go, mostly on foot,
-and often in limited in time, that he was obliged to walk very fast,
+and often so limited in time, that he was obliged to walk very fast,
 and frequently to run, to reach the meeting timely;
 which severity he bore with remarkable patience.
 His mother was affected with great anxiety and grief,
@@ -872,7 +874,7 @@ and wear very mean clothes, and work very hard, if I were able, and upon any mea
 if but lawful calling.
 It hath been matter of wonder to me,
 how any that appear to carry any pretensions to religion, dare run such great ventures,
-sometimes beyond their own bottom or abilities;
+sometimes beyond their own bottoms or abilities;
 which to me hath always appeared an unwarrantable risk; and, as I apprehend,
 pride and ostentation is much the occasion of it, which are much against truth,
 and men are no better for their greatness, for the more plain and the more humble we are,
@@ -1008,7 +1010,7 @@ One first day morning a young woman preaching in their meeting,
 and Samuel fixing his eye upon her, she seemed to point at him,
 and uttered the following expressions with great energy,
 "`A traditional Quaker! thou comest to meeting as thou went from it the last time,
-and goest from it, as thou earnest to it; but art no better for thy coming:
+and goest from it, as thou camest to it; but art no better for thy coming:
 what wilt thou do in the end?`" These words were so
 exactly adapted to his state at that time,
 that he conceived them to have been spoken to himself and was, as it were,
@@ -1148,7 +1150,7 @@ but if not, touch him, who dare.`" This laconic speech uttered with a determined
 had its effect, the officers went off, and left Samuel again at full liberty.
 
 Samuel being elevated several steps above the attendant crowd,
-it burnished him with a favourable opportunity to give them a second exhortation,
+it furnished him with a favourable opportunity to give them a second exhortation,
 the people were very quiet and attentive, appeared respectful and well satisfied; and he,
 having discharged himself of what he conceived his duty,
 retired to the inn full of peace and consolation.
@@ -1212,7 +1214,7 @@ In the latter part of the voyage, they met with a violent storm,
 such as the sailors said they had not known before, and it came upon them so suddenly,
 that they were not prepared for it; the water came in upon them and so increased,
 that it was seven or eight feet deep in the hold.
-It stayed the water casks fastened on the decks,
+It staved the water casks fastened on the decks,
 whereby they lost above a ton and a half of water; washed some hogs overboard,
 and destroyed a great number of their fowl.
 These losses were irreparable; the sails were torn like paper;
@@ -1289,7 +1291,7 @@ applied to the court of Common Pleas for a prohibition,
 upon a suggestion that Easter offerings are not due,
 but where there are particular customs warranting the payment of them,
 and whether there was such a custom in the parish of Swasham,
-the Spritual courts had no right to try.
+the Spiritual courts had no right to try.
 And on this foundation the court granted a prohibition; but at the same time,
 at the instance of Say`'s counsel the court obliged Fuller
 to declare in prohibition within a limited time,
@@ -1515,7 +1517,7 @@ lord chief justice Willis began with fine encomiums
 on the large body of people called Quakers,
 for their loyalty and usefulness;
 then took notice of sergeant Leeds learned dissertation on the original of Easter offerings;
-but said be should not meddle with things he did not well understand,
+but said he should not meddle with things he did not well understand,
 but confine himself to deliver his opinion according to law,
 yet should defer his full determination to a further hearing,
 as he supposed there were more counsel to speak in the cause:
@@ -1755,7 +1757,7 @@ his health was impaired,
 yet he attended meetings '`till his disorder so increased
 as to render him incapable of further public service.
 
-His conversation was innocently cheerful, 1758.
+His conversation was innocently cheerful,
 yet grave and instructive; he was a man of a weighty spirit,
 and valiant for the cause of truth; a sharp reprover of libertine professors,
 but tender to the humble and contrite ones; strong in judgment, sound in doctrine,

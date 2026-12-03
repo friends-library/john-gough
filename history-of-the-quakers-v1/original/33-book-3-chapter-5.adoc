@@ -54,7 +54,7 @@ and determined to execute the penal laws with severity.
 
 Not only the justices and inferior magistrates were chosen from men of this partial cast;
 but judges and other administrators of the law,
-who ought to be strict dispenser of justice without respect to persons,
+who ought to be strict dispensers of justice without respect to persons,
 seem to have been selected to fill the benches,
 more in consideration of a passionate spirit against non-conformists,
 than that jurisprudence or that conscientious reverence to equity and legal justice,
@@ -345,11 +345,11 @@ as a specimen of the kind of justice dispensed in this reign.
 
 John Crook and others being brought before the justices at Hick`'s-hall,
 and on their examination pointing out the illegality of their apprehension without warrant,
-and the proceedings there upon, were notwithstanding committed to prison.
+and the proceedings thereupon, were notwithstanding committed to prison.
 An indictment was drawn up against them, upon the late act against Quakers;
 after which they were removed to Newgate in order to their trial at the Old Bailey.
 On the 25th of the month called June, three of them were selected to begin with,
-viz. John Crook, termed gentleman, Isaac Grey, physician, and John Boston, goldsmith,
+viz. John Crook, termed gentleman, Isaac Grey, physician, and John Bolton, goldsmith,
 men of property and character, who notwithstanding,
 as the first symptom of the disposition of the court,
 were now ranked with the vilest criminals,
@@ -377,14 +377,14 @@ if any I be guilty of.
 
 [.discourse-part]
 _Judge._
-You are here demanded to take the required to oath of allegiance,
+You are here demanded to take the oath of allegiance,
 and when you have done that, you shall be heard about the other,
 for we have power to tender it to any man.
 
 [.discourse-part]
 _John Crook._
 Not to me upon this occasion, in this place,
-for I am brought thither as an offender already, and not to be made an offender here,
+for I am brought hither as an offender already, and not to be made an offender here,
 or be obliged to criminate myself.
 I challenge the benefits of the laws of England;
 for by them is a better inheritance derived to me as an Englishman,
@@ -516,7 +516,7 @@ and several speaking together.
 
 The prisoners demanded their privilege to make their
 defence before the jury brought in their verdict,
-but this was refused them, the chief judge refused, having remarked,
+but this was refused them, the chief judge having remarked,
 that "`if the Quakers had liberty to speak, they would make themselves famous,
 and their judges odious`" instead of guarding the subjects rights,
 they had recourse to their usual exclamation, "`Stop their mouths,
@@ -550,7 +550,7 @@ read to the following purpose, viz.
 [.embedded-content-document.legal]
 --
 
-The jury for the king do find that John Crook, John Boston, and Isaac Grey,
+The jury for the king do find that John Crook, John Bolton, and Isaac Grey,
 are guilty of refusing to take the oath of allegiance,
 for which you do incur a premunire, which is
 the forfeiture of all your real estates during life, and your personal estates forever,
@@ -561,7 +561,7 @@ And this is your sentence.
 
 John Crook replied, "`We are still under God`'s protection.`"
 
-The Court was adjourned, and the prisoners, remanded to Newgate.
+The Court was adjourned, and the prisoners remanded to Newgate.
 
 Such a mockery of justice as this trial exhibits, I trust,
 for the reputation and honour of the nation,
@@ -606,7 +606,7 @@ etc. from which the foregoing abridged account is abstracted.
 On the 23rd of the following month (as was supposed by order
 from the king) they were set at liberty by the jailer;
 but two days afterward,
-John Boston and Isaac Grey were taken again by the jailer`'s servants,
+John Bolton and Isaac Grey were taken again by the jailer`'s servants,
 and carried back to prison;
 (John Crook being gone to the country and not to
 be found) how long they were detained there,
@@ -619,7 +619,7 @@ as this particularly of 3. Jac.
 for the oath of allegiance etc. and that therefore to make a new law,
 particularly pointed at them on that account, was not only superfluous,
 but adding grievance to grievance upon a body of people already under heavy oppression,
-against whom; nothing worthy of suffering had been proved.
+against whom nothing worthy of suffering had been proved.
 And seeing in the first succeeding instance the new law was not enforced;
 but an old law made against popish recusants, and them only,
 perverted to the punishment of innocent men while those against whom it was made,
@@ -633,7 +633,7 @@ Such was the disposition of those who had power in their hands at this time, the
 legislature, judges, justices, ecclesiastics and laics to extirpate this society;
 that under the pressure of afflictions and calamities
 the most feelingly distressing to mankind,
-and the apprehension of more to come, these seemed for them no human help;
+and the apprehension of more to come, there seemed for them no human help;
 yet trusting in that divine Being,
 for the serving and obeying of whom in the sincerity of their hearts,
 they were persecuted,
@@ -666,7 +666,7 @@ in reply to the judge`'s inquiry, "`When did you take the oath of allegiance?`"
 The judge`'s answer was, "`I meddle not with your imprisonment, but finding you here,
 I tender you the oath of allegiance; will you take it or no?
 I tell you the danger that will follow: You will incur a premunire,
-and forfeit your estate to the King.
+and forfeit your estate to the King.`"
 
 [.discourse-part]
 _R+++.+++ Smith._
@@ -760,8 +760,8 @@ were released by the King`'s warrant.
 
 In Sussex, Ambrose Rigge was committed to prison, indicted next assizes,
 tried immediately, and sentence of premunire passed upon him,
-by which was adjudged to lose all his lands and tenements during life,
-his good and chattels forever, and suffer imprisonment during the King`'s pleasure.
+by which he was adjudged to lose all his lands and tenements during life,
+his goods and chattels forever, and suffer imprisonment during the King`'s pleasure.
 Upon that sentence he was kept in prison ten years and four months.
 
 To recite all the hard and illicit treatment this
