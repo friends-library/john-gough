@@ -65,7 +65,7 @@ Besse,
 Vol 1. p. 304.
 {footnote-paragraph-split}
 On the
-7th of the month called June was a meeting at London,
+7th of the month called June was a meeting at
 the house of William Mullins of Vine-street, Holborn, when one Atkins,
 bailiff to the Earl of Southampton, came to the window,
 swearing desperately that he would quake them; and gathered a mob,
@@ -242,7 +242,7 @@ Edmund Cross, John Pike, Richard Waite and William Halley,
 were taken out of a meeting at Horsley and set in the stocks
 six hours for coming thither on the Sabbath day,
 etc. etc. George Taylor and his wife,
-riding on the first day of the first week to Puddimore meeting,
+riding on the first day of the week to Puddimore meeting,
 had one of their horses taken away; and on the same day of the next week,
 passing thither again through Ilchester, had their mare taken away, with saddle,
 pillion and bridle.
@@ -367,7 +367,7 @@ representing to those successively in authority the suffering cases of their fri
 either by word of mouth, in writing or in print.
 So upon this change of government,
 fresh application was made to this parliament for relief in a very extraordinary proposal:
-A printed paper presented to them,
+A printed paper was presented to them,
 subscribed by one hundred and sixty-four of this people,
 wherein (referring to the account of their sufferings before presented
 to the parliament) they offer themselves freely person for person to lie
@@ -627,8 +627,8 @@ In this year were taken for tithes,
 From William Driver of Tremlic, for 1£ 14s. demanded,
 goods worth --12£ From Thomas Pinson of Ditto, for 14£ 1s. demanded,
 goods worth -- 57£ From William Burroughs of Great Fenborough, for 30£ 8s. 6d. demanded,
-goods worth -- 40£ From Arthur Goddard of Clapton, for 3£ 10s. demanded,
-goods worth -- 14£ From Richard White of Mendlelham, for 4£ demanded,
+goods worth -- 40£ From Arthur Goddard of Clopton, for 3£ 10s. demanded,
+goods worth -- 14£ From Richard White of Mendlesham, for 4£ demanded,
 goods worth -- 15£ For 53£ 13s. 6d. Total Taken -- 138£
 
 Lucy Oxe, widow, her son-in-law Christopher Sharpe, and Lucy his wife,
