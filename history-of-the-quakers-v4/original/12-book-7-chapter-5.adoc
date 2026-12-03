@@ -1053,19 +1053,19 @@ of being supported by the charity of their friends.
         <p class="tableblock"><em>£.</em></p>
       </td>
       <td class="tableblock halign-left valign-top">
-        <p class="tableblock"><em>.s</em></p>
+        <p class="tableblock"><em>s.</em></p>
       </td>
       <td class="tableblock halign-left valign-top">
-        <p class="tableblock"><em>.d</em></p>
+        <p class="tableblock"><em>d.</em></p>
       </td>
       <td class="tableblock halign-left valign-top">
         <p class="tableblock"><em>£.</em></p>
       </td>
       <td class="tableblock halign-left valign-top">
-        <p class="tableblock"><em>.s</em></p>
+        <p class="tableblock"><em>s.</em></p>
       </td>
       <td class="tableblock halign-left valign-top">
-        <p class="tableblock"><em>.d</em></p>
+        <p class="tableblock"><em>d.</em></p>
       </td>
       <td class="tableblock halign-left valign-top"></td>
     </tr>
@@ -1532,7 +1532,7 @@ of being supported by the charity of their friends.
         <p class="tableblock">0</p>
       </td>
       <td class="tableblock halign-left valign-top">
-        <p class="tableblock">By Do</p>
+        <p class="tableblock">By Do.</p>
       </td>
     </tr>
     <tr>
@@ -1618,7 +1618,7 @@ that their refusal of such demands is purely conscientious, since no reasonable 
 considering his circumstances and family would incur
 such severe sufferings on any other account.
 
-Tis therefore, humbly submitted, whether such prosecutions,
+`'Tis therefore, humbly submitted, whether such prosecutions,
 frequently attended with excommunications and imprisonments,
 be not grievances which call for redress,
 and whether it be not reasonable to restrain the prosecutors
@@ -1727,7 +1727,7 @@ in maintaining the constitution of the church of England,
 in its present happy establishment, and the legal rights of the clergy;
 and in particular for the steady and vigorous opposition,
 which he had lately given to the attempt that had been lately made upon
-them`" The latter from the clergy in the neighbourhood of Devizes,
+them.`" The latter from the clergy in the neighbourhood of Devizes,
 Wiltshire,
 to manifest the grateful sense they "`retain of their preservation
 from that strange and unheard of infringement of their rights,
@@ -1769,7 +1769,7 @@ The same motion is said to have been made, but in vain, in one house of parliame
 and when it succeeded in another house,
 the few instances they alleged (not above four or five,
 if I am rightly informed) and those so little to the purpose, when inquired into,
-as shown how great reason they and their friends
+as showed how great reason they and their friends
 had to guard against the specification of particulars.
 And it was astonishing to hear them plead unpreparedness,
 after they had represented those abuses in the gross,
@@ -1798,7 +1798,7 @@ of with as much expedition as the nature of the case would admit.
 that the instances alleged "`were not above four or five,`"
 whereas they were more than twice as many hundred,
 and the greatest part so much to the purpose,
-as clearly shown (not "`how great reason they, and their friends,
+as clearly showed (not "`how great reason they, and their friends,
 had to guard against the specification of particulars,`" but,) how great reason
 they had to petition for redress of grievances so severe and oppressive.
 

@@ -551,15 +551,15 @@ having given great offence to the ministry.
 William Denny.
 
 [.signed-section-context-close]
-Philadelphia, 15th July, 1757, 2 o`'Clock
+To Mr. Israel Pemberton, and the other Gentlemen.
 
 --
 
 [.embedded-content-document.letter]
 --
 
-[.letter-heading]
-To Mr. Israel Pemberton, and the other Gentlemen.
+[.signed-section-context-open]
+Philadelphia, 15th July, 1757, 2 o`'Clock.
 
 [.salutation]
 Gentlemen,
@@ -618,7 +618,7 @@ but to manifest our regard to the public interest,
 to be greater than to our private characters;
 we shall for a few days suspend the printing of our address,
 that there may be no possibility of charging us by
-the publication "`inflaming the minds of the Indians.`"
+the publication "`with inflaming the minds of the Indians.`"
 
 Signed by appointment,
 and on behalf of the trustees and treasurer of the friendly association--for
