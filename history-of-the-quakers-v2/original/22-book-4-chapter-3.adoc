@@ -43,7 +43,7 @@ Edmund Peckover of Fakenham, Norfolk,
 was prosecuted on the statute for 20£. a month,
 of which his son gave the following account.
 "`Our adversaries are wholly bent to ruin us;
-they have distrained for 120£.£. for the king`'s use, as they say,
+they have distrained for 120£. for the king`'s use, as they say,
 upon the statute of 20£. a month,
 and have taken above forty pieces of serges and stuff, some whole and some cut;
 also seventeen pieces of linen, callicoes and Scotch cloth;
@@ -106,7 +106,7 @@ Praying the Almighty to preserve and direct you.
 --
 
 But little redress could be obtained from the judges at this time,
-nor it is surprising it could not, if the assertion of one of our historians be true,^
+nor is it surprising it could not, if the assertion of one of our historians be true,^
 footnote:[[.book-title]#Neale, v. 2,# p. 697.]
 that the papists being excluded from places of trust,
 the court had no tenderness for non-conformists;
@@ -158,7 +158,7 @@ his province to cause inquiry to be made,
 1st,
 What number of persons by common estimation reside
 within the respective parishes under their care?
-2ndly, What number of popish recreants, or persons suspected of recusancy?
+2ndly, What number of popish recusants, or persons suspected of recusancy?
 3rdly, What number of other dissenters of what sect soever,
 which either obstinately refuse,
 or wholly absent themselves from the communion of the church,
@@ -176,7 +176,7 @@ and confirms them by numerous authorities.
 
 And in consideration of the unhappy divisions and animosities prevailing in the nation,
 he also wrote this year, an excellent treatise,
-under the entitled title of England`'s Present Interest Considered, wherein,
+under the title of England`'s Present Interest Considered, wherein,
 to allay the heats of contending parties,
 he shows the consistency of a general liberty of conscience with the peace of the kingdom:
 A work wherein the liberal charity of real Christianity and the
@@ -193,7 +193,7 @@ nor do worthy minds think less favourably of honest and humble monitors.
 Oftentimes princes are deceived, and kingdoms prejudiced for want of them.
 Certain it is that there are few kingdoms in the world more divided within themselves,
 and whose religious interests lie more seemingly cross to accommodation,
-than that we live in; which renders the magistrate`'s taste hard,
+than that we live in; which renders the magistrate`'s task hard,
 and occasions him a difficulty almost invincible.
 
 Your endeavours for an uniformity have been numerous;
@@ -283,7 +283,7 @@ While William Penn was thus employed in pointing out the true interests of the n
 Robert Barclay was appropriating his labours to the service of truth,
 and of the society of which he was a member;
 it was in this year he published his Apology for the true Christian Divinity,
-in being an explanation and vindication of the principles
+being an explanation and vindication of the principles
 and doctrines of the people called Quakers;
 to which he prefixed an epistle to King Charles II. remarkable
 for the plain dealing and honest simplicity of address,
@@ -355,7 +355,7 @@ which those tenets Robert Barclay touches in a slight and superficial manner,
 etc. his meaning might have been better understood,
 and the truth or error more certainly owned or refuted,
 but as he hath thought proper to veil his subject in mystery,
-I own myself unequal to the talk of unriddling his enigmatic assertions.]
+I own myself unequal to the task of unriddling his enigmatic assertions.]
 It is observable that Barclay touches in a slight, superficial and hasty manner,
 some tenets, which when amply explained, exposed the Quakers to severe censures;
 and in this he discovers plainly the weakness of his cause.
@@ -414,8 +414,10 @@ ____
 [quote, French Encyclopedie, word Quaker]
 ____
 _Je n`'ai point de honte d`'avouer que j`'ai lu avec un plaisir singulier,
-L`'Apologie du Quakerisme par Robert Barclay: il m`'a convincu que c`'est tout calcule,
-le system le plus raisonable, et le plus parfait qu`'on ait encore imagine._
+// lint-disable invalid-characters
+L`'Apologie du Quakerisme par Robert Barclay: il m`'a convainçu que c`'est tout calcule,
+// lint-disable invalid-characters
+le system le plus raisonable, et le plus parfait qu`'on ait encore imaginé._
 
 I am not ashamed to own that I have read Robert Barclay`'s Apology
 for Quakerism over and over again with singular satisfaction:
@@ -431,7 +433,7 @@ and do really think it the most masterly,
 charitable and reasonable system that I have ever seen:
 It solves the numerous difficulties raised by other sects,
 and by turns thrown at one another,
-and shows all parts of scripture to be uniform and consistent.`"
+and shows all parts of scripture to be uniform and consistent.
 ____
 
 In the course of this year William Hall, of Congleton in Cheshire,
@@ -453,7 +455,7 @@ When some of the sufferers on an appeal were acquitted by the jury,
 the justices would not accept their verdict,
 but at the next sessions gave treble costs against the appellants.
 The chief informer was one called John Widdobury of Hanklow, Esq;
-who being in debted 40£. upon bond to Thomas Brassley, a member of that meeting,
+who being indebted 40£. upon bond to Thomas Brassley, a member of that meeting,
 upon his demand of payment, was incensed against him,
 and thus vented his wrath upon his friends.
 He also got an old excommunication revived against Thomas Brassley,
@@ -513,7 +515,7 @@ who committed him to Newgate for abusing the priest and disturbing him in his of
 though he had not spoken a word to the priest,
 nor had the priest attempted to officiate at all, but made his retreat as aforesaid.
 He was brought to trial at Hicks`'s-hall at the same session with Penn and Mead;
-and with the other prisoners was fined in.
+and with the other prisoners was fined in
 31£. 13s. 4d. for a pretended charge of divers evil
 carriages and contempt in words and deeds,
 by them severally committed in and towards the court;
@@ -562,7 +564,7 @@ and being much affected with the melancholy event of her husband`'s removal,
 she expressed her affection to his memory, in an excellent testimony to his worth.
 Sewel.]
 Then having given the master some instructions about his outward affairs,
-he expressed that as to his wife and children, he had left them no portions;
+he expressed "`that as to his wife and children, he had left them no portions;
 but had endeavoured to make God their father.`"
 Then taking his leave of the company, he said, "`I cannot see one of you,
 but wish you all well.`"

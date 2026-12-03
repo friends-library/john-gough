@@ -22,7 +22,7 @@
 * Second Order for the discharge of Prisoners
 
 As it was about this time that the people called Quakers in England received
-intelligence the severities against their friends in New England,
+intelligence of the severities against their friends in New England,
 having been carried so far,
 that the government had not only made a law to banish them on pain of death;
 but had actually put some of them to death upon that sanguinary and unauthorized law,
@@ -42,7 +42,7 @@ After much hardship, by imprisonment and many cruel stripes,
 he had been banished from Boston on pain of death.
 Returning soon after to visit his friends in prison there, he was apprehended,
 and kept night and day in an open jail, chained to a log of wood,
-during an extreme cold winter, exceeding in clemency our severest seasons in England.
+during an extreme cold winter, exceeding inclemency our severest seasons in England.
 This poor man seems to have been persecuted with peculiar inveteracy of malice.
 In his former imprisonment, he was kept in a prison so close, without sustenance,
 that it bore the appearance of a design to suffocate or famish him,
@@ -67,7 +67,7 @@ Will you put me to death for breathing the air in your jurisdiction?
 What have you against me?
 I appeal to the laws of England for my trial, if by them I am found guilty,
 I refuse not to die.
-His appeal court, as usual, over-ruled his appeal,
+The court, as usual, over-ruled his appeal,
 and attempted to persuade him to a recantation,
 and a conformity to the religion prescribed by their laws.
 But the concern of his mind being to testify against that religion,
@@ -126,7 +126,7 @@ put in execution in the following manner.
 First a morning lecture was appointed,
 in which the priest animated the magistrates to the execution of the intended tragedy.
 Although I pay a regard to a sincere religious disposition under every profession,
-yet I feel something exceeding disgusting, and even mocking,
+yet I feel something exceeding disgusting, and even shocking,
 at cloaking cruelty and injustice under the mask of sanctity,
 and bringing in a shew of religion in aid of a conduct which
 violates the plainest laws of humanity and morality.
@@ -155,7 +155,7 @@ These expressions awakened the tender feelings and commiseration of many of the 
 which being observed by one Allen, a priest then present,
 in order to prevent the effects of such impressions, he cried out, "`People,
 I would not have you think it strange to see a man so willing to die,
-for it is no new thing: and "`you may read how the Apostle saith,
+for it is no new thing: and you may read how the Apostle saith,
 that some shall be given up to strong delusions,
 and even dare to die for it;`" though the text saith no such thing;
 but the blind zeal of the man hurried him into a perversion of the scripture,
@@ -209,7 +209,7 @@ but be careful ye be not found fighters against God.
 And the captain said, "`why had you not come to the prison?`"
 The reason was because I heard the man might go if he would,
 and therefore I called him down from the tree, and said, "`come down, William,
-you may go if will.`"
+you may go if you will.`"
 Then Capt.
 Oliver said, "`It was no such matter,`" and asked, what had I to do with it?
 and bid me be gone.
@@ -230,7 +230,7 @@ Thomas Wilkie
 
 --
 
-At the same court which William Leddra was condemned to death, Edward Wharton,
+At the same court by which William Leddra was condemned to death, Edward Wharton,
 who had been imprisoned near a year, was brought before their tribunal, where,
 when he appeared,
 he very reasonably demanded the cause wherefore he was forced from his habitation,
@@ -422,7 +422,7 @@ _Wenlock._
 Be not proud, neither let your spirits be lifted up;
 God doth but wait till the measure of your iniquity be filled up,
 and that you have run your ungodly race,
-then the wrath of God come upon you to the uttermost.
+then will the wrath of God come upon you to the uttermost.
 And as for thy part, it hangs over thy head, and is near to be poured down upon thee,
 and shall come as a thief in the night suddenly, when thou thinkest not of it.^
 footnote:[It is very remarkable that some time after,
@@ -500,7 +500,7 @@ footnote:[Those who had been condemned to death before him were deprived of this
 but the government of England being changed by the King`'s restoration,
 they began to be afraid to go on in the former course,
 of condemning without a trial by jury,
-as being subversive of the fundamental laws of England, and rights of Englishman.]
+as being subversive of the fundamental laws of England, and rights of Englishmen.]
 
 [.discourse-part]
 _Wenlock._
@@ -529,7 +529,7 @@ this I have to say to you in the fear of the living God:
 Jury, take heed what you do, for you swear by the living God,
 that you will true trial make, and just verdict give, according to the evidence.
 Jury, look for your evidence: what have I done to deserve death?
-Keep your hands out of innocent blood.`'
+Keep your hands out of innocent blood.
 This one of the jurymen acknowledged to be good counsel, yet the generality,
 either prejudiced in their minds, or afraid of the displeasure of the court,
 from which they had received their lesson, soon brought him in guilty.
@@ -544,7 +544,7 @@ _Wenlock._
 The Lord doth justify me, who art thou that condemnest?
 
 Then the court proceeded to vote as to the sentence of death,
-to which several of them divided, would not consent,
+to which several of them would not consent,
 being by his steadfastness in manifesting his innocence,
 and the iniquity of their unsanctioned law,
 convinced in their consciences that he had done nothing worthy of death.
@@ -610,7 +610,7 @@ upon which Wenlock remarked that "`It was thought the gallows had been their las
 that their magistrates had alleged that their law was a good and wholesome law,
 made for their peace, and the safe-guard of their country,`" adding,
 "`what! are your hands weakened?
-the power of God is over you all`" The prison doors being set open,
+the power of God is over you all.`" The prison doors being set open,
 the prisoners were by appointment of the court, by a guard armed with swords,
 driven out of the jurisdiction into the wilderness-country, and there left.
 
@@ -675,7 +675,7 @@ so that calling to some of the lords to hear it, he said, "`Lo,
 these are my good subjects of New England, but I will put a stop to them.`"
 The king being hereby prepossessed against them,
 readily complied with Edward Burrough`'s solicitations,
-who mandamus representing the case as urgent,
+who representing the case as urgent,
 as not knowing how many more might suffer death, in case of delay,
 he immediately gave orders to the secretary of state
 to prepare a mandamus to stop their proceedings,
@@ -737,7 +737,7 @@ but of his errand and authority they were ignorant.
 Next morning Samuel Shattock went on shore, accompanied only by the master of the ship,
 and going directly to the governor`'s house,
 produced his commission with the King`'s mandamus to the governor,
-who after the perusal thereof, and consulting the deputy governor, The man said,
+who after the perusal thereof, and consulting the deputy governor, said,
 We shall obey his Majesty`'s command.
 After this the passengers came ashore,
 and had a religious meeting with their friends in the town,
@@ -759,7 +759,7 @@ See that you do not neglect this,
 By order of the court,
 
 [.signed-section-signature]
-Eward Rawson, Sec.
+Edward Rawson, Sec.
 
 [.signed-section-context-close]
 Boston, 9th Dec.

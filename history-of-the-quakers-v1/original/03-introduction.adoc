@@ -15,7 +15,7 @@ the Greeks no less than the Barbarians,
 amount to a presumptive proof of the advantage and necessity of a divine revelation,
 to rescue men from error, to illuminate their dark understandings,
 and to convey more just notions of God, of true religion, and acceptable worship.
-Proving the truth of the apostle`'s reasoning, 1 Cor. 2:14.
+Proving the truth of the apostle`'s reasoning, 1 Cor. 2:11,14.
 "`What man knoweth the things of a man, save the Spirit of man,
 that is in him?
 Even so the things of God knoweth no man, but the Spirit of God.
@@ -120,7 +120,7 @@ who knoweth all things, knowing this,
 lays it down as a radical principle requisite in a Christian, to take up his cross daily,
 deny himself, and follow him.
 And for his direction and assistance in reducing this doctrine to practice, hath,
-by his mediation and intercession, procured for;
+by his mediation and intercession, procured for
 him the Gift of the Holy Spirit and Grace of God,
 both to illuminate his darkened understanding with the clear discovery of sin and evil,
 in its conception in the heart;
@@ -141,7 +141,7 @@ to turn the Jews from their prejudice and superstition,
 and the Gentiles from their vanity and idolatry, to the light and spirit of Christ,
 that they might be quickened from the sins and transgressions in which they were dead,
 to serve the Lord in the newness of the spirit of life.
-It was up on this inward principle,
+It was upon this inward principle,
 which cleanses the inside by the washing of regeneration,
 and the renewing of the Holy Ghost,
 that they endeavoured to build up and establish the
@@ -197,7 +197,7 @@ from the internal life of godliness into external observations of days and meats
 into useless ceremonies and unimportant debates.
 As early as the second century we find the churches of the East and West involved
 in a warm dispute upon a point of no greater consequence than whether Easter
-should be celebrated on the day whereon the Jew celebrated the passover,
+should be celebrated on the day whereon the Jews celebrated the passover,
 according to the law of Moses, or on the first day of the succeeding week.
 Frivolous as the subject of this controversy was,
 it was carried on with as much zeal and earnestness as if
@@ -207,7 +207,7 @@ excommunicated, or threatened to excommunicate, the Asiatic churches,
 because they dissented from his decision.
 
 The fourth century produced a revolution in the Christian Church which,
-in its consequences, brought on an almost total reverie to the Gospel of Jesus Christ,
+in its consequences, brought on an almost total reverse to the Gospel of Jesus Christ,
 and the doctrines of his apostles.
 Constantine, emperor of Rome, embraced the profession of Christianity,
 whereby that profession, from an object of persecution, aversion and contempt,
@@ -231,7 +231,7 @@ being in its spirit and tendency the very reverse thereof.
 
 Yet though the visible church had lost the nature,
 she endeavoured to keep up her good name of _The True Church_
-and mother of the faithful Her bishops and priests having,
+and mother of the faithful. Her bishops and priests having,
 many of them adopted the profession of Christianity from worldly motives,
 manifested their conversion to be only in name, their minds remained worldly still.
 They were more intent upon recommending worship by ostentatious pomp and splendour,
@@ -252,7 +252,7 @@ marking their progress with desolation and destruction
 by fire and sword wherever they came;
 perfect strangers to decorum and civilization,
 what religion they had was idolatry of the grossest kind,
-on a profession of Christianity little better: idolatry,
+or a profession of Christianity little better: Idolatry,
 paganism and gross ignorance again overspread all Europe,
 and for a season overran the nations thereof,
 so that even the name and profession of Christianity became greatly obscured.
@@ -332,12 +332,12 @@ that the promotion of pure religion,
 or the salvation of those souls committed to their charge,
 seems to have been the least of their concern.
 Nor were they content with grasping most or all the power and possessions
-of their respective fees into their own hands,
+of their respective sees into their own hands,
 but by the impulse of their unbounded ambition they entered into shameful
 and unchristian contentions with each other for preeminence in dignity,
 and supremacy in power.
 
-The fees of Alexandria, Rome and Constantinople became,
+The sees of Alexandria, Rome and Constantinople became,
 in a short time after Constantine`'s public profession of the Christian faith,
 possessed of so much power and wealth,
 that to gain possession of them engaged the emulous efforts of the principal ecclesiastics;
@@ -385,7 +385,7 @@ not to extort or secure property to themselves.
 They sought not theirs, but them.
 
 The church continued for some ages to defray the necessary expences,
-by the voluntary contributions or its members,
+by the voluntary contributions of its members,
 and while she was under a state of suffering and persecution it is natural
 to suppose she was preserved in humility and heavenly mindedness for what
 could nourish pride in men treated with universal contempt and hatred,
@@ -423,7 +423,7 @@ in order to get the revenues of the church into their possession;
 relieved the deacons from the charge of the administration, and took it upon themselves.
 When the bishops of Rome, assuming the title of Universal Bishop,
 affected the state of secular princes,
-they soon found means to appropriate the lands of the church of Rome to the fee.
+they soon found means to appropriate the lands of the church of Rome to the see.
 Other bishops soon followed their example,
 and engrossed to themselves the patrimony of the churches under their care,
 of consequence, the poor and other necessary charges of the church,
@@ -447,7 +447,7 @@ various other pretexts were contrived to increase it still more: Purgatory, pena
 dispensations, indulgences,
 were crafty impositions upon the credulity of these
 dark ages to extort gain to the priesthood:
-The living were deceived in to liberality; and the dying,
+The living were deceived into liberality; and the dying,
 in their weakest moments of despondency and approaching dissolution,
 were beset by designing ecclesiastics,
 to obtain bequests under the notion of purchasing
@@ -490,7 +490,7 @@ footnote:[From The Rise and Progress of the People Called Quakers]
 
 Even during these ages of gross darkness there arose a few individuals
 endued with light and sense to discern the enormities abounding
-in the church fortitude to bear their testimony against them,
+in the church, fortitude to bear their testimony against them,
 and fidelity to seal their testimony with their blood.
 For the general darkness was too gross as yet to admit a full display of light,
 and the dominion of priestcraft over the consciences of the people so riveted,
@@ -531,7 +531,7 @@ as far as their power extended, and stopped up the avenues of free inquiry,
 by implanting in the human mind an implicit trust in their doctrines and decrees,
 were very much alarmed and exasperated at these efforts to cast off the yoke,
 and unveil the mystery of iniquity.
-And accordingly made these Vaudois and Albiegenses feel the weight
+And accordingly made these Vaudois and Albigenses feel the weight
 of their resentment in all its strength and violence.
 Most of their teachers were dragged to the stake;
 and it was only the increasing number and power of their adherents,
@@ -564,7 +564,7 @@ under colour of means to obtain eternal happiness.
 Formey writes, "`Amongst the most zealous promoters of this war, called holy,
 but that in reality was most execrable, we find Dominick Guzman, a Spaniard,
 who founded the order of Preachers called Dominicans,
-and contrived the dreadful tribunal of the inquisition: And Francis of Asisses, who,
+and contrived the dreadful tribunal of the inquisition: And Francis of Assises, who,
 about the same time, gave rise to the order of Minorites or Franciscans.
 These two men were afterwards ranked by the Catholics in the number of their Saints,
 and not undeservedly, if the most bloody fury, and the most extravagant notions,
@@ -597,7 +597,7 @@ one of the members of an embassy sent in 1373 to Pope Gregory at Avignon,
 to remonstrate against the heavy taxes with which England was burdened by the popes,
 he was furnished with an opportunity of seeing the papal court,
 observing the nature of its policy, and the licentiousness of its morals,
-at which he conceived much disgust, persuading himself it was the fee of Antichrist.
+at which he conceived much disgust, persuading himself it was the see of Antichrist.
 
 He applied himself with diligence to the study of the sacred writings,
 and was the first who translated them into English.
@@ -711,7 +711,7 @@ and the encouragement thereof, than for experience in religion,
 or promoting it in purity: The liberality of his disposition,
 and his affectation of great splendour and magnificence,
 ran him into a profusion of expence,
-to which even the revenues of the papal fee were inadequate.
+to which even the revenues of the papal see were inadequate.
 So that in order to provide a more ample supply, he resorted, amongst other means,
 to a sale of indulgences; the dispersing of which in Saxony was committed to one Tetzel,
 a Dominican friar.
@@ -780,7 +780,7 @@ and after some time his translation, being revised and corrected by Archbishop C
 was established by authority, and in the year 1538, by command of King Henry VIII.
 was set up in every parish church, (so called) in order that the people might read it.
 This was a great step in favour of the reformation,
-and greatly increased the adherents there to.
+and greatly increased the adherents thereto.
 But this was the utmost of the reformation in this reign;
 King Henry continually wavering between the old religion and the new,
 kept and left the reformation in an imperfect state.
@@ -865,7 +865,7 @@ and the building or repairing the places of worship,
 an additional burden upon their hearers.
 And although the reformation in some degree diminished
 both the power and the property of the priesthood,
-yet it left the more than enough of both to answer the end of a perfect reform,
+yet it left them more than enough of both to answer the end of a perfect reform,
 or to redress all the grievances complained of under the former hierarchy.
 It left them titles of distinction unheard and unthought of in the primitive church,
 such as archbishops, deans, archdeacons.
@@ -1089,7 +1089,7 @@ that it was difficult for them to adhere closely together,
 or for others to know precisely what the system of their doctrines was.
 Their political sentiments coincided with their religious tenets,
 being favourable to civil liberty, but to a degree which proved, by experience,
-too refined for the present slate of civil society.
+too refined for the present state of civil society.
 In ecclesiastical government they were for independency;
 in civil government for republicanism.
 To them our modern historians ascribe the origin of the doctrine of toleration,
@@ -1114,7 +1114,7 @@ comprehend any body of men under one general character,
 which is most frequently the result of the narrow spirit of party zeal,
 and secret antipathy,
 rather than that generosity of sentiment and dispassionate temper of mind,
-which can calmly investigate truth and applaud virtue, wherever it may be sound.
+which can calmly investigate truth and applaud virtue, wherever it may be found.
 I believe the Independents, in common with other societies,
 in their first separation from the established church,
 were generally actuated by conscientious motives;
@@ -1131,7 +1131,7 @@ and their jealousy of losing their power,
 which many looked upon as a violent and unjust usurpation,
 pushed them upon some measures, which cannot be defended upon the principles of religion,
 morality or humanity.
-Their reputation, not withstanding,
+Their reputation, notwithstanding,
 was very considerable for wisdom and political capacity
 in the administration of public affairs,
 during which they made a conspicuous figure;
@@ -1248,13 +1248,13 @@ they maintained the liberty of prophesying,
 as any individual was authorized and qualified by the gift or
 influence of the holy Spirit; some of them held war to be
 inconsistent with Christianity,
-and scrupled to take an oath they insisted that the gospel ought to be free,
+and scrupled to take an oath; they insisted that the gospel ought to be free,
 and denied the right of tithes, or other compulsory maintenance of ministers.]
 also made profession of neglecting, if not renouncing and censuring,
 not only the necessity, but use of all human learning, as to the ministry,
 and all other qualifications to it, besides the helps and gifts of the Spirit of God,
 and those natural and common to men.
-And for a time they seemed like of _John_ of old,
+And for a time they seemed like _John_ of old,
 _a burning and a shining light to other societies_.
 
 They were very diligent, plain and serious, strong in scripture and bold in profession,

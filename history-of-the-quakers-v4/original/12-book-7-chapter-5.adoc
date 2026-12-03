@@ -54,7 +54,7 @@ prosecutions in the Exchequer and Ecclesiastical Courts,
 many of them manifested a disposition to persecution still,
 as far as their hands were not tied up by the letter of the law,
 by applying to these more ruinous methods; and when an easy,
-ready and expensiveness mode of recovery is in their power,
+ready and unexpensive mode of recovery is in their power,
 what is it but persecution to attempt the ruin of a man,
 or prosecute him to perpetual imprisonment on account of a conscientious scruple?
 
@@ -267,7 +267,7 @@ of being supported by the charity of their friends.
         <p class="tableblock">Derbyshire</p>
       </td>
       <td class="tableblock halign-left valign-top">
-        <p class="tableblock">6</p>
+        <p class="tableblock">3</p>
       </td>
       <td class="tableblock halign-left valign-top">
         <p class="tableblock">5</p>
@@ -1119,7 +1119,7 @@ of being supported by the charity of their friends.
     </tr>
     <tr>
       <td class="tableblock halign-left valign-top">
-        <p class="tableblock">Richard Cafe</p>
+        <p class="tableblock">Richard Case</p>
       </td>
       <td class="tableblock halign-left valign-top"></td>
       <td class="tableblock halign-left valign-top">
@@ -1574,7 +1574,7 @@ they also presented a petition and the annexed case to the parliament then sitti
 [.embedded-content-document.address]
 --
 
-=== Case of the The Case of the People called Quakers.
+=== The Case of the People called Quakers.
 
 In the seventh and eighth years of the reign of king William the third,
 an act was passed for the more easy recovery of small tithes, offerings, oblations,
@@ -1633,9 +1633,11 @@ whereby they manifested themselves no less eager to hold fast the power of oppre
 which the law had left them, in the recovery of the tithe than the tithe itself.
 Three anonymous pamphlets soon made their appearance,
 reported to be all the productions of bishops.
-Two of them appear so little to the purpose, as to bring little credit their authors,
+Two of them appear so little to the purpose, as to bring little credit to their authors,
 or little strength to the cause; but the third,
-supposed to be written _Codex juris Ecclesiastici Anglicani_ ably answered
+supposed to be written by the then bishop of London,
+a strenuous advocate for ecclesiastical power,
+(the author of _Codex juris Ecclesiastici Anglicani_ ably answered
 by judge Foster) handled the subject more fully and more artfully
 in a pamphlet under the title of the _Country Parson`'s Plea,
 Against the Quaker`'s Bill for Tithes, etc._
@@ -1678,7 +1680,7 @@ especially bills for the reformation of the church,
 against which they are certain of having as many remonstrances, as there are deaneries,
 archdeaconries, chapters, colleges or ecclesiastical precincts in England and Wales.`"]
 Counsel was heard in behalf of the petitioners,
-and several alterations passeth in proposed in the bill,
+and several alterations proposed in the bill,
 which after long repeated debates surmounted all opposition,
 and was sent up to the lords.
 
@@ -1687,7 +1689,7 @@ many petitions were here also presented against it.
 The petitioners were ordered to be heard by their counsel upon the second reading,
 and it was ordered, that counsel in favour of the bill should be heard at the same time.
 Upon the second reading of the bill, they were heard for and against it,
-and after they had finished and were withdrawn, a motion was made for commuting the bill,
+and after they had finished and were withdrawn, a motion was made for committing the bill,
 whereupon a very long debate ensued.
 
 The motion was made by lord H+++_______+++n
@@ -1724,7 +1726,7 @@ for the many and great "`instances of his care and vigilance
 in maintaining the constitution of the church of England,
 in its present happy establishment, and the legal rights of the clergy;
 and in particular for the steady and vigorous opposition,
-which he had lately given to the attempt that hail been lately made upon
+which he had lately given to the attempt that had been lately made upon
 them`" The latter from the clergy in the neighbourhood of Devizes,
 Wiltshire,
 to manifest the grateful sense they "`retain of their preservation
@@ -1783,7 +1785,7 @@ Now by the real state of the case it will appear that,
 1+++.+++ The people called Quakers made no false representation
 of the clergy`'s having abused the liberty,
 etc. in publishing a list of the grievous sufferings of their friends,
-in cases wherein Reflections they might have recovered their claims in a more easy way.
+in cases wherein they might have recovered their claims in a more easy way.
 
 [.numbered]
 2+++.+++ That when they were early challenged to make good their
@@ -1820,7 +1822,7 @@ till an act of grace came out, and set him at liberty.
 Adam Laurence and Eliz.
 Vokins, prosecuted in the ecclesiastical court,
 at the suit of John Piggott and Thomas Price, wardens of the parish of West-Charlow;
-were committed to Reading jail, on a writ _de Excommunicate capiendo,_
+were committed to Reading jail, on a writ _de Excommunicato capiendo,_
 on the 18th of the month called January, 1702,
 and continued prisoners between six and seven years,
 till discharged by an act of grace in 1709:
@@ -1829,7 +1831,7 @@ a long imprisonment for a demand of about nine shillings from both of them!
 +++[+++1703.]
 John Tydd of Chatteris, was prosecuted in the Exchequer,
 at the suit of William Turkington, parson of Chatteris;
-for a demand of thirty-four millings, for two years small tithes,
+for a demand of thirty-four shillings, for two years small tithes,
 and was committed to Cambridge castle, on the 14th of the month called August, 1703,
 and continued prisoner, above six years and two months,
 till discharged by an act of grace, on the 28th of October, 1709.
@@ -1863,7 +1865,6 @@ They were imprisoned 11 months, and released by an act of grace.
 Israel Fell, prosecuted for tithes, at the suit of William Turton, parson of Standish;
 was a prisoner four years for tithe, but of one shilling value;
 and then discharged upon the death of the prosecutor.
-298
 
 +++[+++Middlesex.]
 William Jackson, Robert Chalkley, Arnold Frowd, John Beale, Jonathan Wood,
@@ -2111,7 +2112,7 @@ at the suit of Joshua Leaper, tithe-farmer under Humphrey Drake, rector of Amers
 
 The original demand for tithes on Thomas Ellwood was about
 12s. For which he had taken from him household goods,
-and an horse, worth 24£. 7s. 5d.
+and an horse, worth 24£. 7s. 6d.
 
 On A. Butterfield 7 or 8£. for which he had taken from him corn, hay, and cattle,
 worth 90£. 0s. 8d.
@@ -2159,7 +2160,7 @@ by which was seized and taken from him in December, 1717:
         <p class="tableblock">14 Cows, 6 heifers and 3 yearlings, valued at</p>
       </td>
       <td class="tableblock halign-left valign-top">
-        <p class="tableblock">11</p>
+        <p class="tableblock">77</p>
       </td>
       <td class="tableblock halign-left valign-top">
         <p class="tableblock">0</p>
@@ -2338,7 +2339,7 @@ in the Ecclesiastical Court: in 1707, in the Common Pleas.
 The first of which issued in the seizure of his cattle,
 to the value of above 40£. for 7£. 16s. demanded.
 The second, in his imprisonment in Ailsbury jail, on an attachment.
-The third, in his imprisonment there, on a writ _de Excommunicate capiendo._
+The third, in his imprisonment there, on a writ _de Excommunicato capiendo._
 And the fourth,
 in a seizure of his goods to the value of above 100£.
 for a demand of 25£. for two years tithe;
@@ -2385,7 +2386,7 @@ got an execution, and for an original demand of 16s. 9d. for six years,
 made a seizure of his household goods, and a cow,
 to the value of 20£. leaving him nothing of value for the use of his wife and children.
 
-+++[+++Warcestershire 1700.]
++++[+++Worcestershire, 1700.]
 Isaac Averill, of Broadway, was prosecuted for tithes, on the statute for treble damages,
 at the suit of the Lady Coventry.
 The jury found the value of the tithe for three years,
@@ -2410,7 +2411,7 @@ etc. worth 38£. 4s. 4d.
 Isaac Averill, aforesaid, was prosecuted for tithes, on the statute for treble damages,
 at the suit of Anthony Stevens, renter, of one fourth part of his tithes.
 The said Isaac Averill, for 5£. 5s. demanded by Stevens,
-had taken from him in the year 1709, corn, bedding, and other goods, worth 4l/. 4s.
+had taken from him in the year 1709, corn, bedding, and other goods, worth 44£. 4s.
 
 +++[+++1710.]
 Isaac Averill was again prosecuted on the same statute for tithes,
@@ -2455,9 +2456,9 @@ Lyddon was committed to Taunton jail, in the month called April, 1697,
 and was continued prisoner many years, till he died.
 
 +++[+++Yorkshire, 1699.]
-Richard Parrott and Samuel Spanton of Nafterton,
+Richard Parrott and Samuel Spanton of Nafferton,
 were prosecuted in the Ecclesiastical court, for tithes and Easter-offerings,
-at the suit of Robert Jaggon of Nafterton, impropriator or tithe-farmer.
+at the suit of Robert Jaggon of Nafferton, impropriator or tithe-farmer.
 Parrot and Spanton,
 were both committed to York castle on a writ _de Excommunicato capiendo,_
 on the 13th of the month called March, 1699: The prosecutor`'s demand on Spanton,
@@ -2496,7 +2497,7 @@ from ruinous prosecutions, being passed into an act;
 but could not prevent free remarks being made upon the many hard cases,
 contained in the specification published at the instance of their advocate,
 expressive of censure and dislike of such proceedings.
-To prevent or alleviate the disrepute to publish their character,
+To prevent or alleviate the disrepute to their character,
 naturally resulting there from,
 the clergy of several dioceses published examinations of these cases,
 as far as those of their respective dioceses were concerned.
@@ -2538,7 +2539,7 @@ at the suit of Thomas Sayer and William Slater, wardens, for a church-rate so ca
 The demands were on Walton, two shillings and six pence,
 Lackenby, two pence halfpenny, Dixon one farthing; on the widow Murwaite, four pence,
 and on Dalton, one farthing; they were all committed to Durham jail,
-on a writ _de excommunicado capiendo;_ but several of their neighbours,
+on a writ _de excommunicato capiendo;_ but several of their neighbours,
 troubled at their imprisonment for such trifles, paid the demands of the court,
 and got them discharged.
 {footnote-paragraph-split}
@@ -2598,7 +2599,7 @@ to frustrate any such attempt.
 ____
 
 By the different examinations on the part of the clergy,
-and the vindications of their brief accounts the people called
+and the vindications of their brief account, the people called
 Quakers had a controversy on their hands till the year 1740,
 by which time they received the following account of a similar prosecution,
 whereby three friends were committed to York castle.
@@ -2642,7 +2643,7 @@ for nine years small tithes, 4£. 19s. 9d. Burn, for nine years small tithes,
 57£. 3s. 4d. and for our conscientiously refusing to pay the abovesaid sums,
 we were taken up by attachments issuing out of the Exchequer court in Easter term, 1740,
 and committed prisoners to York castle, the 30th of 3rd month called May following,
-and have great loss and detriment of our families.
+and have remained prisoners here ever since, to the great loss and detriment of our families.
 
 [.signed-section-signature]
 Richard Ward

@@ -98,7 +98,7 @@ drew from him the following remonstrance:
 [.embedded-content-document.letter]
 --
 
-Consider what is the cause, that what thou desirest: not to be done is yet done:
+Consider what is the cause, that what thou desirest not to be done is yet done:
 Is it not that thou mayest please men?
 that thou mayest do the false teachers of this nation and wicked men a pleasure:
 Thou knowest of some in this city and elsewhere, whom we know to be just men,
@@ -112,7 +112,7 @@ but there seems in thee rather a favouring of them,
 by connivance at the actors of cruelty, to the strengthening of their hands,
 than any dislike shewn by thee, in bearing witness, as thou oughtest to do, against them;
 and this makes that thou canst not be clear in the sight of God in these things,
-because not helped by thee, when thou hast power to help them.`"^
+because not helped by thee, when thou hast power to help them.^
 footnote:[Sewel p. 165]
 
 --
@@ -216,13 +216,13 @@ exclusive of all others, and a confession of faith^
 footnote:[Soon after this a confession of faith,
 drawn up by several of the teachers at the Savoy, was published;
 and George Fox having previously procured a copy of it,
-not withstanding the parliamentary prohibition, he animadverted upon it with freedom,
+notwithstanding the parliamentary prohibition, he animadverted upon it with freedom,
 and published his remarks about the same time, the Church Faith, as they termed it,
 was published, which incensed some of the members to that degree,
 that one of them threatened him, "`That they must have him to Smithfield.`"
 To which menace he replied, he was over their fires and feared them not,
 wishing him to consider whether all people had been
-without a faith this one thousand hundred years,
+without a faith this one thousand six hundred years,
 that the priests must now make them one;
 that as Christ Jesus was the author of the apostles faith,
 of that of the primitive church and of the martyrs,
@@ -257,7 +257,7 @@ were not likely to have a tender regard for the liberties of other men.
 
 In the next session of this parliament,
 in pursuance of an article in the aforementioned instrument of government,
-the members who had parliament been excluded by Oliver`'s
+the members who had been excluded by Oliver`'s
 council were admitted to take their seats in the house,
 which seems to have produced a majority less favourable to his views,
 and less pliant to his will than that of the former sessions;
@@ -287,7 +287,7 @@ It was upon this occasion that Thomas Aldam, taking off his cap, tore it, saying
 footnote:[Sewel, 185]
 
 The public preachers at this time,
-both palliate and promote persecution and rigorous measures against the Quakers,
+both to palliate and promote persecution and rigorous measures against the Quakers,
 so called, took great pains to represent them as a people deluded,
 deceived and involved in error; and particularly to Cromwell and others in authority:
 For which reason Edward Burrough, in a letter to the Protector,

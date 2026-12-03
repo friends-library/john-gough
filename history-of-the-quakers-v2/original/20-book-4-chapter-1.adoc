@@ -13,7 +13,7 @@
 
 The people called Quakers enjoyed little ease to their persons or security
 of their property from their first appearance to this time;
-and particularly during the twelve.
+and particularly during the twelve
 years of this reign, we have seen persecution succeeding persecution,
 and one penal law added to another, whereby they were exposed to imprisonment, premunire,
 exile and woeful depredation;
@@ -29,7 +29,7 @@ in substance as follows:
 
 [.numbered]
 1+++.+++ The King publishes it, in virtue of his supreme power in ecclesiastical matters,
-which is aright inherent in his person, and acknowledged by several acts of parliament.
+which is a right inherent in his person, and acknowledged by several acts of parliament.
 
 [.numbered]
 2+++.+++ He declares his express resolution to be,
@@ -97,7 +97,7 @@ who affected not the reputation of politicians, nor ranked with any political pa
 and only wished to lead a quiet and peaceable life, in all godliness and honesty;
 it is not to be wondered at,
 if they readily accepted the ease and liberty granted by the King`'s declaration,
-to which as peaceable subjects they had an undoubted right,
+to which as peaceable subjects they had an undoubted right.
 But for this temporary exemption from persecution they were
 principally thankful to that providential hand,
 which over-rules the kingdoms of this world; superintends and directs the actions of men,
@@ -131,7 +131,7 @@ of the great number (upwards of 400) to be included in them.
 The Lord Keeper, Sir Orlando Bridgeman, generously and voluntarily remitting his fees,
 they thought themselves under a necessity to make
 further application to the King to moderate the rest,
-who accordingly issued his order, That the pardon,
+who accordingly issued his order, "`That the pardon,
 though comprehending a great number of persons, do yet pass as one pardon,
 and pay but as one.`"
 
@@ -159,7 +159,7 @@ were almost immediately set at liberty:
 But how to extend the benefit thereof to those imprisoned in the country,
 and particularly the remoter counties,
 occasioned the friends concerned considerable thought and trouble;
-for the patent-containing no less than eleven skins of vellum,
+for the patent containing no less than eleven skins of vellum,
 was too long to take many copies, and too cumbersome to be easily carried far;
 yet being heartily engaged for the speedy release of all their friends,
 who had been long confined, their care and industry surmounted all difficulties,
@@ -190,7 +190,7 @@ While this manly and open testimony of this society in their
 conduct gave great offence and vexation to the persecutors,
 as baffling their scheme of establishing uniformity,
 and warding off the blow from the other sects of dissenters, who,
-as most feared and heated for the severities they had suffered under their hands,
+as most feared and hated for the severities they had suffered under their hands,
 were principally aimed at;
 it procured them the esteem and grateful regard of
 the more ingenuous part of other dissenters,
@@ -245,7 +245,7 @@ London for justice against Thomas Hicks.
 
 The principal Baptists, being partisans of Hicks,
 did not discover that regard to truth and justice
-which might reasonably be expected Baptists,
+which might reasonably be expected
 from a society professing reformed religion,
 but seemed chiefly inclined to screen a brother from detection,
 more than to do justice to the injured parties for his undeserved defamation:
@@ -287,7 +287,7 @@ to make good the charge against Hicks as principal,
 and his compurgators as accessaries, before a public and free auditory;
 but they were too wary to appear further either in person or print.
 
-Thus ended this controversy, which was at tended with this consequence,
+Thus ended this controversy, which was attended with this consequence,
 that the aim of this unprovoked assault upon the principles
 and reputation of this society was remarkably frustrated,
 and these dialogues,
@@ -384,7 +384,7 @@ for if they had not an aversion to the principles of the declaration,
 they had now a fair opportunity of legalizing it,
 by converting it into an act of parliament.^
 footnote:[It is remarkable that the parliament, even yet,
-seem to consider impunity to Dissenters at the greatest grievance;
+seem to consider impunity to Dissenters as the greatest grievance;
 for although there were far greater to complain of,
 particularly the violation of public credit, in shutting up the exchequer,
 to the irreparable injury of numbers,

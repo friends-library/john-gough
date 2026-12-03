@@ -2,7 +2,7 @@
 
 [.chapter-synopsis]
 * Pennsylvania granted by the Crown to William Penn
-* Of which he is made Governor and absolute Proprieto
+* Of which he is made Governor and absolute Proprietor
 * William Penn publishes a Description of the Country, and encouraging Terms of Settlement
 * He takes Shipping for his Province
 * And at his Arrival is received with joy and Affection
@@ -14,7 +14,7 @@
 Sir William Penn, who had been long employed in the station of admiral,
 both under Oliver Cromwell and King Charles the Second,
 at his death had a considerable debt due to him from the crown,
-either for arrears or for advances via made to government
+either for arrears or for advances made to government
 in the sundry expeditions in which he was engaged.
 The King in lieu of pecuniary satisfaction, by letters patent,
 bearing date the 4th of the month called March, 1680-1, granted to William Penn,
@@ -115,7 +115,7 @@ to settle under the government of a man with whose humanity, liberality of senti
 and religious regard to justice and equity they were well acquainted.
 
 In about two months they finished their voyage,
-during which William Penn manifested a- fatherly concern
+during which William Penn manifested a fatherly concern
 for his people`'s welfare and accommodation in every respect,
 edifying them by his good conversation,
 holding religious meetings with them regularly during their passage,
@@ -143,7 +143,7 @@ or the legal possession according to the laws of England,
 sufficient to establish his right to this country,
 without purchasing it from the natives,
 to whom by right of possession it properly belonged.
-He entered into and confirmed Indians.
+He entered into and confirmed
 a treaty with them for this purpose, whereby they,
 for a valuable consideration in purchase,
 freely ceded to him and his heirs the lands in question,
@@ -297,7 +297,7 @@ in doctrine and practice maintained amongst them,
 he gradually experienced his heart regulated,
 and all the irregularity of the passions and affections,
 which produce disorder and discord, subdued by the power of this inward principle,
-which convinceth of evil; and being illuminated thereby to keep in view an higher object:
+which convinceth of evil; and being illuminated thereby to keep in view an higher object
 than the praise of men or worldly splendor,
 I believe his principal aim was in all his actions
 and proceedings to stand approved of his Maker,

@@ -52,7 +52,7 @@ shall for the first offence suffer imprisonment not exceeding three months,
 or pay a sum of money not exceeding 5£. upon record made upon oath,
 under the hands and seals of two justices of peace: for the second offence,
 the penalty to be doubled: and for the third offence,
-being convicted before the justices at their quarter sessions) or judge of assize,
+being convicted before the justices at their quarter sessions, or judge of assize,
 by the verdict of a jury,
 to be transported to some of the American plantations
 (excepting New England and Virginia) for seven years,
@@ -90,6 +90,7 @@ I have met with no account of any others condemned to transportation upon this a
 but with numbers of these who were.
 Other classes of dissenters could dissemble,
 temporize or meet clandestinely to avoid the force of the law;
+but the Quakers (so called) were more upright
 than to evade sufferings by insincerity,
 more regardful of the reputation of their religious persuasion,
 than to give an advantage against it by mean subterfuges,
@@ -129,8 +130,7 @@ In Herefordshire, George Fox writes, we were told of a great meeting of Presbyte
 who had engaged themselves to stand and give up all rather than forsake their meetings.
 When they heard of the proclamation the people assembled, but the priest was fled,
 and left them to themselves.
-Then.
-they met in Leominster privately, and provided bread, cheese and drink,
+Then they met in Leominster privately, and provided bread, cheese and drink,
 that if the officers should come they might put up their bibles and fall to eating.
 The like contrivance they had in other places.]
 
@@ -270,8 +270,8 @@ Bridgman addressed the jury with this angry speech, "`My masters, what do you me
 Will you make a nose of wax of the law, and suffer the law to be baffled?
 Those that think to deceive the law, the law will deceive them,
 Why don`'t you find the bill?`"
-With this menace and fresh instructions he sent them out again,
-The jury they then found the bill, with which the court seemed well pleased.
+With this menace and fresh instructions he sent them out again;
+they then found the bill, with which the court seemed well pleased.
 Four of the prisoners were then brought to the bar, who pleaded not guilty, and added,
 we have transgressed no just law: but replied the judge,
 you have transgressed this law (holding the conventicle
@@ -296,7 +296,7 @@ is sufficient for their conviction.
 but singly determine the fact.`"
 The jury, with these instructions, went out, and soon brought them in guilty,
 and the judge forthwith passed sentence upon them,
-viz. You shall be transported beyond these as to the island of Barbados,
+viz. You shall be transported beyond the seas to the island of Barbados,
 there to remain for seven years.
 
 Then the other four were sent to the bar, and tried in like manner,
@@ -319,8 +319,8 @@ and those to Jamaica at 6£. telling him they were freemen,
 and that six of them would carry goods.
 When they were brought to the master, and he found they were under compulsion,
 he refused to receive them,
-as his who refuses contract was to carry freemen and no others.
-The jailer, vexxed at the disappointment, betook himself to the secretary of state,
+as his contract was to carry freemen and no others.
+The jailer, vext at the disappointment, betook himself to the secretary of state,
 and made oath, that he had contracted with Thomas May for the prisoners passage,
 as persons convicted by the act.
 May being sent for, took with him witnesses of his contract; but the secretary told him,
@@ -329,8 +329,8 @@ he must carry the prisoners.
 During this time they were closely confined,
 and but few of their friends admitted to see them.
 
-The master being thus compelled to transport them, they were put on board;
-but put on more by the master,
+The master being thus compelled to transport them against his will, they were put on board;
+but put on shore by the master,
 and taken in again sundry times between London and Gravesend; it being very remarkable,
 that although many other vessels passed them down the river, this ship could make no way,
 nor with the utmost application of the seamen make sail to any purpose.
@@ -408,7 +408,7 @@ and fifty-nine of them to Newgate for four days,
 where they had not room to sit down nor scarce to stand,
 being close shut up among the felons, without respect to age or sex.
 On the 28th one hundred and seventy-five were also sent to Newgate as privately as possible,
-the magistrates, its probable,
+the magistrates, it`'s probable,
 being ashamed to expose their unrelenting severity to the public eye.
 On the 4th of September two hundred and thirty-two more were committed.
 
@@ -513,7 +513,7 @@ the marshal and his men should attend the meetings,
 and be prepared to give evidence against the next sessions.
 
 On the 10th of October the sessions began at Hicks`'s-hall before Sir John Robinson,
-and on the 1 3th a bill of indictment was preferred
+and on the 13th a bill of indictment was preferred
 against sixteen Quakers for the third offence,
 about which the grand jury could not agree that night, but next morning,
 at the importunity of the justices, found the bill by a small majority.
@@ -604,7 +604,7 @@ First, four married women condemned to the house of correction for twelve months
 the rest to banishment; the men to Barbados, and the women to Jamaica,
 there to remain seven years.
 
-Thus the persecuting magistrates and judges to the house continued to imprison,
+Thus the persecuting magistrates and judges continued to imprison,
 try and condemn to banishment the members of this society in great numbers, there being,
 by an account published at this time, upwards of six hundred in prison.
 All the absurdity and arbitrariness of their proceedings particularly
@@ -643,7 +643,7 @@ in whom we have a fresh instance of the unfeeling barbarity which actuated his p
 for being taken fasting out of prison, though in a weak state of health,
 and under a course of physic,
 and carried down the river on a very cold day without any refreshment afforded him;
-within a little time after he was put on on board, he died there.
+within a little time after he was put on board, he died there.
 His body was brought back to London,
 and interred in the burying ground belonging to his friends.
 George Whitehead, who knew him, gives the following account of Robert Hayes:
